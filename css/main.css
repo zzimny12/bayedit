@@ -1,0 +1,711 @@
+/* 메인 배너 */
+.main-banner {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border: 0;
+  outline: 0;
+  box-shadow: none;
+  background: var(--color-background);
+}
+
+.main-banner__viewport { width: 100%; overflow: hidden; cursor: grab; touch-action: pan-y; }
+.main-banner__viewport:active { cursor: grabbing; }
+.main-banner__image { -webkit-user-drag: none; user-select: none; }
+.main-banner__track { display: flex; transition: transform 700ms ease-in-out; will-change: transform; }
+.main-banner__viewport, .main-banner__track, .main-banner__slide, .main-banner__image { border: none !important; outline: none !important; box-shadow: none !important; }
+.main-banner__slide { position: relative; flex: 0 0 auto; aspect-ratio: 1920 / 850; overflow: hidden; color: var(--color-support-text); }
+.main-banner__slide::after { position: absolute; inset: 0; z-index: 1; content: ""; pointer-events: none; }
+.main-banner__slide--benefit::after { background: linear-gradient(90deg, transparent 43%, rgb(20 28 31 / 4%) 58%, rgb(20 28 31 / 38%) 100%); }
+.main-banner__slide--guarantee::after { background: linear-gradient(90deg, rgb(20 28 31 / 38%) 0%, rgb(20 28 31 / 12%) 34%, transparent 65%); }
+.main-banner__image { position: absolute; inset: -1px; width: calc(100% + 2px); height: calc(100% + 2px); object-fit: cover; }
+.main-banner__copy { position: absolute; z-index: 2; top: 50%; right: 10%; width: min(36%, 660px); transform: translateY(-50%); text-align: center; text-shadow: 0 1px 12px rgb(0 0 0 / 25%); }
+.main-banner__slide--benefit .main-banner__copy { top: 62%; }
+.main-banner__copy--left { right: auto; left: 10%; width: min(30%, 540px); text-align: left; }
+.main-banner__copy h1, .main-banner__copy h2 { margin-bottom: 20px; font-family: var(--font-italiana); font-size: clamp(40px, 3.5vw, 68px); font-weight: 400; line-height: 1.1; }
+.main-banner__copy > p { font-size: clamp(14px, 1.1vw, 21px); line-height: 1.7; }
+.main-banner__benefits { margin-top: 20px; font-size: clamp(13px, 1vw, 19px); line-height: 1.8; }
+.main-banner__benefits li::before { content: "✓ "; }
+.main-banner__headline { margin-bottom: 8px; font-size: clamp(18px, 1.6vw, 30px) !important; font-weight: 600; }
+.main-banner__link { display: inline-flex; align-items: center; gap: 12px; margin-top: 24px; padding-bottom: 5px; border: 0; color: inherit; font-size: clamp(13px, 0.95vw, 18px); }
+.main-banner__controls { position: absolute; right: 50%; bottom: clamp(18px, 2.5vw, 48px); display: flex; align-items: center; transform: translateX(50%); color: var(--color-support-text); }
+.main-banner__dot:focus-visible { outline: 0; box-shadow: 0 0 0 2px var(--color-support-text); }
+.main-banner__pagination { display: flex; align-items: center; gap: 8px; }
+.main-banner__dot { width: 7px; height: 7px; padding: 0; border: 0; border-radius: 50%; background: rgb(255 255 255 / 55%); }
+.main-banner__dot[aria-current="true"] { background: var(--color-support-text); }
+
+/* 카테고리 */
+.category-section { padding: clamp(90px, 10vw, 190px) 5.2% clamp(80px, 10vw, 200px); background: var(--color-background); color: var(--color-body-text); }
+.category-section__eyebrow { margin-bottom: clamp(42px, 5vw, 86px); font-size: clamp(13px, 1vw, 17px); }
+.category-section__heading { font-family: var(--font-italiana); font-size: clamp(42px, 4vw, 72px); font-weight: 400; letter-spacing: -0.045em; line-height: 1.12; }
+.category-section__description { margin-top: 20px; font-size: clamp(16px, 1.25vw, 22px); }
+.category-section__top { position: relative; }
+.category-section__more { position: absolute; right: 2%; bottom: -40px; display: inline-flex; align-items: center; gap: 12px; padding-bottom: 6px; border-bottom: 1px solid currentColor; font-size: clamp(14px, 1vw, 17px); }
+.category-section__more span { font-size: 1.2em; transition: transform 200ms ease; }
+.category-section__more:hover span { transform: translateX(5px); }
+.category-section__list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 5.8vw; }
+.category-section__card { position: relative; display: block; aspect-ratio: 420 / 420; overflow: hidden; border-radius: 28px; color: var(--color-support-text); }
+.category-section__card::after { position: absolute; inset: 0; background: linear-gradient(180deg, transparent 64%, rgb(0 0 0 / 52%) 100%); content: ""; transition: opacity 250ms ease; }
+.category-section__image { width: 100%; height: 100%; object-fit: cover; transition: transform 500ms ease; }
+.category-section__card picture { display: block; width: 100%; height: 100%; }
+.category-section__card:hover .category-section__image { transform: scale(1.04); }
+.category-section__label { position: absolute; right: 10px; bottom: 16px; left: 10px; z-index: 1; text-align: center; font-size: clamp(16px, 1.25vw, 23px); line-height: 1.2; }
+
+/* 제작 과정과 해안 영감 */
+.making-section { overflow: hidden; background: var(--color-background); color: var(--color-body-text); }
+.making-section__stage { padding-top: 283px; background-image: url("../bayedit_images/main_image/04_pc_youngdo.jpg"); background-position: center top; background-repeat: no-repeat; background-size: 100% 700px; }
+.making-section__panel { position: relative; width: min(1620px, calc(100% - 80px)); min-height: 970px; margin: 0 auto; overflow: hidden; border-radius: 32px; color: var(--color-support-text); }
+.making-section__panel::before { position: absolute; inset: 0; background: #a1c0d4; content: ""; opacity: 0.78; }
+.making-section__inner { position: relative; z-index: 1; width: min(1230px, calc(100% - 80px)); margin: 0 auto; padding-top: 52px; }
+.making-section__eyebrow { font-size: 16px; line-height: 1.4; }
+.making-section__heading { margin-top: 34px; font-family: var(--font-italiana); font-size: clamp(56px, 4vw, 72px); font-weight: 400; letter-spacing: 0.015em; line-height: 1.1; }
+.making-section__description { margin-top: 88px; font-size: 16px; line-height: 2; }
+.making-section__mobile-copy { display: none; }
+.making-section__story-link { position: absolute; top: 340px; right: 0; display: inline-flex; align-items: center; gap: 12px; padding-bottom: 8px; border-bottom: 1px solid currentColor; font-size: 16px; }
+.making-section__story-link span { font-size: 1.2em; }
+.making-section__steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 46px; }
+.making-section__step { position: relative; min-width: 0; text-align: center; }
+.making-section__step > img { width: 100%; aspect-ratio: 295 / 395; border-radius: 16px; object-fit: cover; }
+.making-section__step-label { position: absolute; right: 8px; bottom: 170px; left: 8px; color: var(--color-support-text); font-family: var(--font-italiana); font-size: clamp(26px, 2.2vw, 42px); font-style: italic; line-height: 1; text-shadow: 0 1px 8px rgb(0 0 0 / 25%); }
+.making-section__step-copy h3 { margin-top: 34px; font-size: 15px; font-weight: 700; }
+.making-section__step-copy p { margin-top: 8px; font-size: 13px; line-height: 1.65; }
+.making-section__inspiration { width: min(1620px, calc(100% - 80px)); margin: 100px auto 0; padding-bottom: 200px; }
+.making-section__inspiration > h2 { text-align: center; font-family: var(--font-italiana); font-size: clamp(38px, 2.5vw, 48px); font-weight: 400; letter-spacing: 0.015em; }
+.making-section__inspiration-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin-top: 100px; }
+.making-section__inspiration-card { position: relative; min-width: 0; text-align: center; }
+.making-section__inspiration-card > img { width: 100%; aspect-ratio: 808 / 400; border-radius: 20px; object-fit: cover; }
+.making-section__inspiration-card h3 { margin-top: 44px; font-size: 16px; font-weight: 700; letter-spacing: 0.03em; }
+.making-section__inspiration-card p { margin-top: 4px; font-size: 16px; }
+
+/* Soft Shore 컬렉션 */
+.soft-shore-section { overflow: hidden; padding-bottom: 200px; background: var(--color-background); color: var(--color-body-text); }
+.soft-shore__intro { display: grid; grid-template-columns: 1fr 1fr; align-items: stretch; }
+.soft-shore__hero-image { position: relative; z-index: 2; width: 100%; height: min(43.23vw, 830px); border-bottom-right-radius: 20.83% 24.1%; object-fit: cover; }
+.soft-shore__intro-copy { display: flex; flex-direction: column; justify-content: center; padding: 0 7% 0 20.5%; }
+.soft-shore__number { font-family: var(--font-italiana); font-size: 18px; letter-spacing: 0.03em; }
+.soft-shore__tagline { margin-top: 56px; font-size: 17px; }
+.soft-shore__intro-copy h2 { margin-top: 10px; font-family: var(--font-italiana); font-size: clamp(42px, 3.1vw, 56px); font-weight: 400; letter-spacing: -0.03em; line-height: 1.2; }
+.soft-shore__description { margin-top: 72px; font-size: 16px; line-height: 2.1; }
+.soft-shore__mobile-story { display: none; }
+.soft-shore__story { position: relative; z-index: 1; height: 1001px; margin: -63px 0 0 8.125%; }
+.soft-shore__story::before { position: absolute; top: 0; left: 0; width: 100%; height: 771px; background: url("../bayedit_images/main_image/05_pc_collection_soft_shore_2.jpg") center / cover no-repeat; content: ""; }
+.soft-shore__story-copy { position: relative; z-index: 1; display: grid; grid-template-columns: 32.5% 67.5%; width: min(1210px, calc(100% - 120px)); margin: 0 auto; padding-top: 210px; }
+.soft-shore__story-title > p { font-family: var(--font-italiana); font-size: 34px; font-style: italic; }
+.soft-shore__story-title h3 { margin-top: 18px; font-family: var(--font-italiana); font-size: 26px; font-weight: 400; line-height: 1.7; }
+.soft-shore__story-description { padding-top: 8px; font-size: 16px; line-height: 1.85; }
+.soft-shore__story-description p + p { margin-top: 26px; }
+.soft-shore__products { position: absolute; top: 591px; right: 9.3%; z-index: 2; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; width: min(1038px, 70%); }
+.soft-shore__product-card { position: relative; display: block; aspect-ratio: 330 / 410; overflow: hidden; color: var(--color-support-text); }
+.soft-shore__product-card:first-child { border-top-left-radius: 30.3% 24.4%; }
+.soft-shore__product-card:not(:first-child), .soft-shore__product-card:not(:first-child) > img { border-radius: 0; }
+.soft-shore__product-card > img { width: 100%; height: 100%; object-fit: cover; transition: filter 350ms ease, transform 500ms ease; }
+.soft-shore__product-card:hover > img, .soft-shore__product-card:focus-visible > img { transform: scale(1.04); }
+.soft-shore__product-card:first-child:hover > img, .soft-shore__product-card:first-child:focus-visible > img { transform: none; }
+.soft-shore__product-card:first-child:hover > img, .soft-shore__product-card:first-child:focus-visible > img { filter: blur(4px) brightness(0.68); }
+.soft-shore__product-hover { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 20px; background: rgb(52 44 40 / 22%); opacity: 0; text-align: center; transition: opacity 250ms ease; }
+.soft-shore__product-card:hover .soft-shore__product-hover, .soft-shore__product-card:focus-visible .soft-shore__product-hover { opacity: 1; }
+.soft-shore__product-name { font-family: var(--font-italiana); font-size: 20px; }
+.soft-shore__product-hover > span:not(.soft-shore__product-name):not(.soft-shore__product-link) { font-size: 14px; }
+.soft-shore__product-link { display: inline-flex; align-items: center; gap: 7px; margin-top: 4px; padding-bottom: 4px; border-bottom: 1px solid currentColor; font-size: 14px; }
+
+/* Sunlit Table 컬렉션 */
+.sunlit-table-section { overflow: hidden; padding-bottom: 200px; background: var(--color-background); color: var(--color-body-text); }
+.sunlit-table__intro { display: grid; grid-template-columns: 1fr 1fr; align-items: stretch; }
+.sunlit-table__intro-copy { display: flex; flex-direction: column; justify-content: center; padding: 0 8% 0 31.25%; }
+.sunlit-table__number { font-family: var(--font-italiana); font-size: 18px; letter-spacing: 0.03em; }
+.sunlit-table__tagline { margin-top: 64px; font-size: 17px; }
+.sunlit-table__intro-copy h2 { margin-top: 10px; font-family: var(--font-italiana); font-size: clamp(42px, 3.1vw, 56px); font-weight: 400; letter-spacing: -0.03em; line-height: 1.2; }
+.sunlit-table__description { margin-top: 72px; font-size: 16px; line-height: 2.1; }
+.sunlit-table__hero-image { position: relative; z-index: 2; width: 100%; height: min(48.44vw, 930px); border-bottom-left-radius: 22% 22%; object-fit: cover; }
+.sunlit-table__mobile-story { display: none; }
+.sunlit-table__story { position: relative; z-index: 1; height: 1003px; margin: -128px 8.125% 0 0; }
+.sunlit-table__story::before { position: absolute; top: 0; left: 0; width: 100%; height: 771px; background: url("../bayedit_images/main_image/06_pc_collection_sunlit_table_2.jpg") center / cover no-repeat; content: ""; }
+.sunlit-table__story-copy { position: relative; z-index: 1; display: grid; grid-template-columns: 70% 30%; align-items: center; width: min(1080px, calc(100% - 120px)); margin: 0 0 0 23.9%; padding: 330px clamp(24px, 3vw, 52px) 0 0; box-sizing: border-box; color: var(--color-support-text); }
+.sunlit-table__desktop-story { font-size: 16px; line-height: 1.9; }
+.sunlit-table__story-title { text-align: right; }
+.sunlit-table__story-title > p { font-family: var(--font-italiana); font-size: 34px; font-style: italic; }
+.sunlit-table__story-title h3 { margin-top: 18px; font-family: var(--font-italiana); font-size: 26px; font-weight: 400; line-height: 1.7; }
+.sunlit-table__products { position: absolute; top: 592px; left: 10%; z-index: 2; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; width: min(1038px, 70%); }
+.sunlit-table__products a { display: block; aspect-ratio: 330 / 410; overflow: hidden; }
+.sunlit-table__products li:last-child a { border-top-right-radius: 30.3% 24.4%; }
+.sunlit-table__products img { width: 100%; height: 100%; object-fit: cover; transition: transform 350ms ease; }
+.sunlit-table__products a:hover img, .sunlit-table__products a:focus-visible img { transform: scale(1.04); }
+
+/* Deep Blue Line 컬렉션 */
+.deep-blue-section { overflow: hidden; background: var(--color-background); color: var(--color-body-text); }
+.deep-blue__intro { display: grid; grid-template-columns: 1fr 1fr; align-items: stretch; }
+.deep-blue__intro-copy { order: 2; display: flex; flex-direction: column; justify-content: center; padding: 0 7% 0 20.8%; }
+.deep-blue__number { font-family: var(--font-italiana); font-size: 18px; letter-spacing: 0.03em; }
+.deep-blue__tagline { margin-top: 68px; font-size: 17px; }
+.deep-blue__intro-copy h2 { margin-top: 10px; font-family: var(--font-italiana); font-size: clamp(42px, 3.1vw, 56px); font-weight: 400; letter-spacing: -0.03em; line-height: 1.2; }
+.deep-blue__description { margin-top: 74px; font-size: 16px; line-height: 2.1; }
+.deep-blue__hero-image { position: relative; z-index: 2; order: 1; width: 100%; height: min(48.44vw, 930px); border-bottom-left-radius: 0; border-bottom-right-radius: 22% 22%; object-fit: cover; }
+.deep-blue__mobile-title, .deep-blue__mobile-story { display: none; }
+.deep-blue__story { position: relative; z-index: 1; height: 991px; margin: -117px 0 0 8.125%; }
+.deep-blue__story::before { position: absolute; top: 0; left: 0; width: 100%; height: 771px; background: url("../bayedit_images/main_image/07_pc_collection_deep_blue_2.jpg") center / cover no-repeat; content: ""; }
+.deep-blue__story-copy { position: relative; z-index: 1; display: grid; grid-template-columns: 40% 60%; width: min(1120px, calc(100% - 120px)); margin: 0 0 0 15%; padding-top: 330px; color: var(--color-support-text); }
+.deep-blue__story-title > p { font-family: var(--font-italiana); font-size: 34px; font-style: italic; }
+.deep-blue__story-title h3 { margin-top: 18px; font-family: var(--font-italiana); font-size: 26px; font-weight: 400; line-height: 1.7; }
+.deep-blue__story-description { padding-top: 8px; font-size: 16px; line-height: 1.9; }
+.deep-blue__story-description p + p { margin-top: 26px; }
+.deep-blue__products { position: absolute; top: 581px; right: 9.3%; z-index: 2; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; width: min(1038px, 70%); }
+.deep-blue__products a { display: block; aspect-ratio: 330 / 410; overflow: hidden; }
+.deep-blue__products li:first-child a { border-top-left-radius: 30.3% 24.4%; }
+.deep-blue__products img { width: 100%; height: 100%; object-fit: cover; transition: transform 350ms ease; }
+.deep-blue__products a:hover img, .deep-blue__products a:focus-visible img { transform: scale(1.04); }
+
+/* 중간 PC 폭에서 Sunlit Table 소개 문구가 스토리 배경과 겹치지 않게 조정합니다. */
+@media (min-width: 1201px) and (max-width: 1500px) {
+  .sunlit-table__intro-copy { padding: clamp(90px, 8vw, 120px) 6% 0 clamp(64px, 10vw, 150px); }
+  .sunlit-table__tagline { margin-top: clamp(28px, 3vw, 42px); }
+  .sunlit-table__intro-copy h2 { font-size: clamp(36px, 3vw, 46px); }
+  .sunlit-table__description { margin-top: clamp(36px, 4vw, 58px); font-size: clamp(14px, 1.05vw, 16px); line-height: 1.8; }
+}
+
+/* 태블릿 캡처 폭에서의 레이아웃 보정 */
+@media (min-width: 1025px) and (max-width: 1200px) {
+  .main-banner__copy { right: 4%; width: 54%; }
+  .main-banner__copy h1, .main-banner__copy h2 { font-size: clamp(36px, 5.8vw, 58px); }
+  .main-banner__copy > p { font-size: clamp(16px, 2vw, 21px); }
+  .main-banner__benefits { margin-top: 12px; font-size: clamp(15px, 1.8vw, 19px); }
+  .main-banner__link { margin-top: 18px; font-size: 16px; }
+  .category-section { padding: 8vw 4.9%; }
+  .category-section__heading { font-size: clamp(44px, 6.8vw, 70px); }
+  .category-section__description { margin-top: 8px; }
+  .category-section__more { right: 0; bottom: 0; }
+  .category-section__list { gap: 8px; margin: 5vw -4.9% 0; }
+  .category-section__card { border-radius: 24px; }
+  .category-section__label { bottom: 5px; font-size: clamp(16px, 2.3vw, 23px); }
+
+  .making-section__stage { padding-top: 100px; background-size: 100% 374px; }
+  .making-section__panel { width: min(700px, calc(100% - 48px)); min-height: 800px; border-radius: 30px; }
+  .making-section__inner { width: calc(100% - 52px); padding-top: 36px; }
+  .making-section__heading { margin-top: 28px; font-size: clamp(54px, 6.8vw, 70px); white-space: nowrap; }
+  .making-section__description { margin-top: 24px; font-size: 15px; line-height: 1.7; }
+  .making-section__story-link { top: 310px; font-size: 15px; }
+  .making-section__steps { gap: 10px; margin-top: 128px; }
+  .making-section__step > img { aspect-ratio: 150 / 180; border-radius: 12px; }
+  .making-section__step-label { display: none; }
+  .making-section__step-copy h3 { margin-top: 20px; font-size: 14px; }
+  .making-section__step-copy p { margin-top: 10px; font-size: 12px; line-height: 1.6; }
+  .making-section__inspiration { width: calc(100% - 48px); margin-top: 64px; padding-bottom: 70px; }
+  .making-section__inspiration > h2 { font-size: clamp(34px, 4.6vw, 46px); }
+  .making-section__inspiration-list { gap: 40px; margin-top: 57px; }
+  .making-section__inspiration-card > img { border-radius: 14px; }
+  .making-section__inspiration-card h3, .making-section__inspiration-card p { font-size: 14px; }
+
+  .soft-shore-section { padding-bottom: 149px; }
+  .soft-shore__hero-image { height: 500px; border-bottom-right-radius: 20.83% 24.1%; }
+  .soft-shore__intro-copy { padding: 0 5% 0 16.5%; }
+  .soft-shore__number { font-size: 16px; }
+  .soft-shore__tagline { margin-top: 34px; font-size: 16px; }
+  .soft-shore__intro-copy h2 { margin-top: 8px; font-size: clamp(40px, 4.8vw, 50px); white-space: nowrap; }
+  .soft-shore__description { margin-top: 38px; font-size: 15px; line-height: 1.9; }
+  .soft-shore__story { height: 535px; margin: -60px 0 0 8.6%; }
+  .soft-shore__story::before { height: 417px; }
+  .soft-shore__story-copy { grid-template-columns: 39% 61%; width: calc(100% - 142px); padding-top: 112px; }
+  .soft-shore__story-title > p { font-size: 22px; }
+  .soft-shore__story-title h3 { margin-top: 14px; font-size: 18px; line-height: 1.65; }
+  .soft-shore__story-description { padding-top: 0; font-size: 14px; line-height: 1.75; }
+  .soft-shore__story-description p + p { margin-top: 22px; }
+  .soft-shore__products { top: 313px; right: 9.5%; width: 58%; gap: 5px; }
+  .soft-shore__product-hover { padding: 10px; gap: 7px; }
+  .soft-shore__product-name { font-size: 15px; }
+  .soft-shore__product-hover > span:not(.soft-shore__product-name):not(.soft-shore__product-link), .soft-shore__product-link { font-size: 11px; }
+
+  .sunlit-table-section { padding-bottom: 149px; }
+  .sunlit-table__hero-image { height: 500px; border-bottom-left-radius: 22% 22%; }
+  .sunlit-table__intro-copy { padding: 68px 5% 0 9.8%; }
+  .sunlit-table__tagline { margin-top: 34px; font-size: 16px; }
+  .sunlit-table__intro-copy h2 { font-size: clamp(40px, 4.8vw, 50px); white-space: nowrap; }
+  .sunlit-table__description { margin-top: 35px; font-size: 15px; line-height: 1.9; }
+  .sunlit-table__story { height: 535px; margin: -60px 8.2% 0 0; }
+  .sunlit-table__story::before { height: 417px; }
+  .sunlit-table__story-copy { grid-template-columns: 74% 26%; width: 82%; margin-left: 10.2%; padding-top: 112px; }
+  .sunlit-table__desktop-story { font-size: 14px; line-height: 1.8; }
+  .sunlit-table__story-title > p { font-size: 22px; }
+  .sunlit-table__story-title h3 { font-size: 18px; line-height: 1.65; }
+  .sunlit-table__products { top: 313px; left: 10%; width: 58%; gap: 5px; }
+
+  .deep-blue__intro-copy { order: 2; padding: 54px 5% 0 9.8%; }
+  .deep-blue__hero-image { order: 1; height: 500px; border-bottom-left-radius: 0; border-bottom-right-radius: 22% 22%; }
+  .deep-blue__tagline { margin-top: 34px; font-size: 16px; }
+  .deep-blue__intro-copy h2 { font-size: clamp(40px, 4.7vw, 48px); white-space: nowrap; }
+  .deep-blue__description { margin-top: 34px; font-size: 15px; line-height: 1.85; }
+  .deep-blue__story { height: 534px; margin: -60px 8.2% 0 0; }
+  .deep-blue__story::before { height: 417px; }
+  .deep-blue__story-copy { grid-template-columns: 39% 61%; width: calc(100% - 142px); margin-left: 7.7%; padding-top: 112px; }
+  .deep-blue__story-title > p { font-size: 22px; }
+  .deep-blue__story-title h3 { font-size: 18px; line-height: 1.65; }
+  .deep-blue__story-description { font-size: 14px; line-height: 1.75; }
+  .deep-blue__products { top: 313px; right: 9.5%; width: 58%; gap: 5px; }
+}
+
+@media (max-width: 1024px) {
+  .main-banner__slide { aspect-ratio: 1024 / 453; }
+  .main-banner__copy { right: 4%; width: 54%; }
+  .main-banner__slide--benefit .main-banner__copy { top: 50%; }
+  .main-banner__copy--left { right: auto; left: 10%; width: 42%; }
+  .main-banner__copy h1, .main-banner__copy h2 { font-size: clamp(36px, 5.8vw, 58px); }
+  .main-banner__copy > p { font-size: clamp(16px, 2vw, 21px); }
+  .main-banner__benefits { margin-top: 12px; font-size: clamp(15px, 1.8vw, 19px); }
+  .main-banner__link { margin-top: 18px; font-size: 16px; }
+  .category-section { padding: 8vw 4.9% 8vw; }
+  .category-section__eyebrow { margin-bottom: 6vw; }
+  .category-section__heading { font-size: clamp(44px, 6.8vw, 70px); }
+  .category-section__description { margin-top: 8px; }
+  .category-section__more { right: 0; bottom: 0; }
+  .category-section__list { gap: 8px; margin: 5vw -4.9% 0; }
+  .category-section__card { border-radius: 24px; }
+  .category-section__label { bottom: 5px; font-size: clamp(16px, 2.3vw, 23px); }
+
+  /* 태블릿 제작 과정과 해안 영감 */
+  .making-section__stage { padding-top: 100px; background-size: 100% 374px; }
+  .making-section__panel { width: min(700px, calc(100% - 48px)); min-height: 800px; border-radius: 30px; }
+  .making-section__inner { width: calc(100% - 52px); padding-top: 36px; }
+  .making-section__eyebrow { font-size: 15px; }
+  .making-section__heading { margin-top: 28px; font-size: clamp(54px, 6.8vw, 70px); white-space: nowrap; }
+  .making-section__description { margin-top: 24px; font-size: 15px; line-height: 1.7; }
+  .making-section__story-link { top: 310px; font-size: 15px; }
+  .making-section__steps { gap: 10px; margin-top: 128px; }
+  .making-section__step > img { aspect-ratio: 295 / 395; border-radius: 12px; }
+  .making-section__step-label { display: none; }
+  .making-section__step-copy h3 { margin-top: 20px; font-size: 14px; }
+  .making-section__step-copy p { margin-top: 10px; font-size: 12px; line-height: 1.6; }
+  .making-section__inspiration { width: calc(100% - 48px); margin-top: 64px; padding-bottom: 70px; }
+  .making-section__inspiration > h2 { font-size: clamp(34px, 4.6vw, 46px); }
+  .making-section__inspiration-list { gap: 40px; margin-top: 57px; }
+  .making-section__inspiration-card > img { border-radius: 14px; }
+  .making-section__inspiration-card h3 { margin-top: 24px; font-size: 14px; }
+  .making-section__inspiration-card p { font-size: 14px; }
+
+  /* 태블릿 Soft Shore 컬렉션 */
+  .soft-shore-section { padding-bottom: 149px; }
+  .soft-shore__hero-image { height: 500px; border-bottom-right-radius: 20.83% 24.1%; }
+  .soft-shore__intro-copy { padding: 0 5% 0 16.5%; }
+  .soft-shore__number { font-size: 16px; }
+  .soft-shore__tagline { margin-top: 34px; font-size: 16px; }
+  .soft-shore__intro-copy h2 { margin-top: 8px; font-size: clamp(40px, 4.8vw, 50px); white-space: nowrap; }
+  .soft-shore__description { margin-top: 38px; font-size: 15px; line-height: 1.9; }
+  .soft-shore__story { height: 535px; margin: -60px 0 0 8.6%; }
+  .soft-shore__story::before { height: 417px; }
+  .soft-shore__story-copy { grid-template-columns: 39% 61%; width: calc(100% - 142px); padding-top: 112px; }
+  .soft-shore__story-title > p { font-size: 22px; }
+  .soft-shore__story-title h3 { margin-top: 14px; font-size: 18px; line-height: 1.65; }
+  .soft-shore__story-description { padding-top: 0; font-size: 14px; line-height: 1.75; }
+  .soft-shore__story-description p + p { margin-top: 22px; }
+  .soft-shore__products { top: 313px; right: 9.5%; width: 58%; gap: 5px; }
+  .soft-shore__product-hover { padding: 10px; gap: 7px; }
+  .soft-shore__product-name { font-size: 15px; }
+  .soft-shore__product-hover > span:not(.soft-shore__product-name):not(.soft-shore__product-link), .soft-shore__product-link { font-size: 11px; }
+  .soft-shore__product-link { margin-top: 0; }
+
+  /* 태블릿 Sunlit Table 컬렉션 */
+  .sunlit-table-section { padding-bottom: 149px; }
+  .sunlit-table__hero-image { height: 500px; border-bottom-left-radius: 22% 22%; }
+  .sunlit-table__intro-copy { padding: 68px 5% 0 9.8%; }
+  .sunlit-table__number { font-size: 16px; }
+  .sunlit-table__tagline { margin-top: 34px; font-size: 16px; }
+  .sunlit-table__intro-copy h2 { margin-top: 8px; font-size: clamp(40px, 4.8vw, 50px); white-space: nowrap; }
+  .sunlit-table__description { margin-top: 35px; font-size: 15px; line-height: 1.9; }
+  .sunlit-table__story { height: 535px; margin: -60px 8.2% 0 0; }
+  .sunlit-table__story::before { height: 417px; }
+  .sunlit-table__story-copy { grid-template-columns: 74% 26%; width: 82%; margin-left: 10.2%; padding-top: 112px; }
+  .sunlit-table__desktop-story { font-size: 14px; line-height: 1.8; }
+  .sunlit-table__story-title > p { font-size: 22px; }
+  .sunlit-table__story-title h3 { margin-top: 14px; font-size: 18px; line-height: 1.65; }
+  .sunlit-table__products { top: 313px; left: 10%; width: 58%; gap: 5px; }
+
+  /* 태블릿 Deep Blue Line 컬렉션 */
+  .deep-blue__hero-image { order: 1; height: 500px; border-bottom-left-radius: 0; border-bottom-right-radius: 22% 22%; }
+  .deep-blue__intro-copy { order: 2; padding: 54px 5% 0 9.8%; }
+  .deep-blue__number { font-size: 16px; }
+  .deep-blue__tagline { margin-top: 34px; font-size: 16px; }
+  .deep-blue__intro-copy h2 { margin-top: 8px; font-size: clamp(40px, 4.7vw, 48px); white-space: nowrap; }
+  .deep-blue__description { margin-top: 34px; font-size: 15px; line-height: 1.85; }
+  .deep-blue__story { height: 534px; margin: -60px 8.2% 0 0; }
+  .deep-blue__story::before { height: 417px; }
+  .deep-blue__story-copy { grid-template-columns: 39% 61%; width: calc(100% - 142px); margin-left: 7.7%; padding-top: 112px; }
+  .deep-blue__story-title > p { font-size: 22px; }
+  .deep-blue__story-title h3 { margin-top: 14px; font-size: 18px; line-height: 1.65; }
+  .deep-blue__story-description { padding-top: 0; font-size: 14px; line-height: 1.75; }
+  .deep-blue__story-description p + p { margin-top: 22px; }
+  .deep-blue__products { top: 313px; right: 9.5%; width: 58%; gap: 5px; }
+
+  /* 태블릿은 터치 후 hover가 고정되어 제품 이미지가 잘린 듯 보이지 않게 합니다. */
+  .soft-shore__product-card:hover > img,
+  .soft-shore__product-card:focus-visible > img,
+  .sunlit-table__products a:hover img,
+  .sunlit-table__products a:focus-visible img,
+  .deep-blue__products a:hover img,
+  .deep-blue__products a:focus-visible img { transform: none; }
+  .soft-shore__product-card:first-child:hover > img { filter: none; }
+  .soft-shore__product-card:hover .soft-shore__product-hover { opacity: 0; }
+}
+
+@media (max-width: 600px) {
+  .main-banner__slide { aspect-ratio: 400 / 580; }
+  .main-banner__slide--benefit .main-banner__image { object-position: 22% center; }
+  .main-banner__slide--guarantee .main-banner__image { object-position: 58% center; }
+  .main-banner__slide--benefit::after, .main-banner__slide--guarantee::after { background: linear-gradient(180deg, rgb(20 28 31 / 5%) 18%, transparent 42%, rgb(20 28 31 / 58%) 100%); }
+  .main-banner__copy, .main-banner__copy--left { top: auto; right: 5%; bottom: 17%; left: 5%; width: auto; transform: none; text-align: center; }
+  .main-banner__slide--benefit .main-banner__copy { top: auto; }
+  .main-banner__copy h1, .main-banner__copy h2 { margin-bottom: 18px; font-size: clamp(34px, 8vw, 40px); line-height: 1.1; }
+  .main-banner__copy > p { font-size: 16px; line-height: 1.5; }
+  .main-banner__benefits { margin-top: 20px; font-size: 15px; line-height: 1.9; }
+  .main-banner__link { margin-top: 20px; font-size: 15px; }
+  .main-banner__link span { display: none; }
+  .main-banner__controls { right: 50%; bottom: 14px; transform: translateX(50%); }
+  .main-banner__pagination { gap: 10px; }
+  .main-banner__dot { width: 8px; height: 8px; }
+  .category-section { padding: 45px 0 70px; }
+  .category-section__top { padding: 0 20px; }
+  .category-section__eyebrow { display: none; }
+  .category-section__heading { font-family: var(--font-italiana); font-size: clamp(31px, 7.8vw, 39px); letter-spacing: -0.05em; }
+  .category-section__description { margin-top: 14px; font-size: 14px; }
+  .category-section__more { display: none; }
+  .category-section__list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 52px 12px 0; }
+  .category-section__card { aspect-ratio: 1 / 1; border-radius: 14px; }
+  .category-section__card::after { background: linear-gradient(180deg, transparent 60%, rgb(0 0 0 / 44%) 100%); }
+  .category-section__label { bottom: 9px; font-size: 14px; }
+
+  /* 모바일 제작 과정과 해안 영감 */
+  .making-section__stage { padding-top: 100px; background-size: 100% auto; }
+  .making-section__panel { width: 100%; min-height: 0; border-radius: 0; }
+  .making-section__panel::before { background-size: 100% 100%; opacity: 0.88; }
+  .making-section__inner { width: auto; margin: 0 20px; padding: 8px 0 40px; }
+  .making-section__eyebrow { font-size: 13px; }
+  .making-section__heading { margin-top: 12px; font-size: clamp(28px, 8vw, 32px); letter-spacing: 0; }
+  .making-section__description { margin-top: 8px; font-size: 13px; line-height: 1.55; }
+  .making-section__desktop-copy { display: none; }
+  .making-section__mobile-copy { display: inline; }
+  .making-section__story-link { display: none; }
+  .making-section__steps { grid-template-columns: 1fr; gap: 5px; margin-top: 34px; }
+  .making-section__step { display: grid; grid-template-columns: 150px minmax(0, 1fr); align-items: center; gap: 30px; text-align: left; }
+  .making-section__step-label { display: none; }
+  .making-section__step > img { aspect-ratio: 150 / 180; border-radius: 0; }
+  .making-section__step-copy h3 { margin: 0; font-size: 14px; }
+  .making-section__step-copy p { margin-top: 8px; font-size: 13px; line-height: 1.65; }
+  .making-section__inspiration { width: 100%; margin-top: 22px; padding-bottom: 0; }
+  .making-section__inspiration > h2 { font-size: 24px; }
+  .making-section__inspiration-list { grid-template-columns: 1fr; gap: 16px; margin-top: 26px; }
+  .making-section__inspiration-card { text-align: left; }
+  .making-section__inspiration-card > img { aspect-ratio: 5 / 3; border-radius: 0; }
+  .making-section__inspiration-card > div { position: absolute; right: 12px; bottom: 12px; left: 12px; color: var(--color-support-text); text-align: center; text-shadow: 0 1px 5px rgb(0 0 0 / 40%); }
+  .making-section__inspiration-card h3 { margin: 0; font-size: 14px; }
+  .making-section__inspiration-card p { margin-top: 4px; font-size: 14px; }
+
+  /* 모바일 Soft Shore 컬렉션 */
+  .soft-shore-section { padding-bottom: 0; }
+  .soft-shore__intro { display: flex; flex-direction: column; }
+  .soft-shore__hero-image { order: 2; height: 359px; border-bottom-right-radius: 20.83% 24.1%; }
+  .soft-shore__intro-copy { order: 1; display: block; padding: 68px 20px 46px; }
+  .soft-shore__number { font-size: 16px; }
+  .soft-shore__tagline { margin-top: 28px; font-size: 16px; }
+  .soft-shore__intro-copy h2 { margin-top: 8px; font-size: 32px; line-height: 1.2; }
+  .soft-shore__description { margin-top: 28px; font-size: 16px; line-height: 1.5; }
+  .soft-shore__desktop-break { display: none; }
+  .soft-shore__story { height: 416px; margin: 0; }
+  .soft-shore__story::before { height: 322px; background-position: center; }
+  .soft-shore__story-copy { display: block; width: auto; margin: 0 20px; padding-top: 28px; }
+  .soft-shore__story-title { text-align: right; }
+  .soft-shore__story-title > p { font-size: 17px; }
+  .soft-shore__story-title h3 { margin-top: 8px; font-size: 16px; line-height: 1.55; }
+  .soft-shore__story-description { margin-top: 30px; padding: 0; font-size: 14px; line-height: 1.7; text-align: center; }
+  .soft-shore__desktop-story { display: none; }
+  .soft-shore__mobile-story { display: block; }
+  .soft-shore__products { top: 265px; right: auto; left: 8.25%; width: 91.75%; gap: 4px; }
+  .soft-shore__product-card { aspect-ratio: 330 / 410; }
+  .soft-shore__product-hover { display: none; }
+  .soft-shore__product-card:hover > img, .soft-shore__product-card:focus-visible > img { transform: none; filter: none; }
+
+  /* 모바일 Sunlit Table 컬렉션 */
+  .sunlit-table-section { padding-bottom: 0; }
+  .sunlit-table__intro { display: flex; flex-direction: column; }
+  .sunlit-table__intro-copy { order: 1; min-height: 390px; padding: 42px 20px 24px; }
+  .sunlit-table__number { font-size: 15px; }
+  .sunlit-table__tagline { margin-top: 24px; font-size: 15px; }
+  .sunlit-table__intro-copy h2 { margin-top: 8px; font-size: 30px; line-height: 1.2; }
+  .sunlit-table__description { margin-top: 26px; font-size: 14px; line-height: 1.72; }
+  .sunlit-table__desktop-break { display: none; }
+  .sunlit-table__hero-image { order: 2; width: calc(100% - 30px); height: 361px; margin-left: 30px; border-bottom-left-radius: 22% 22%; }
+  .sunlit-table__story { height: 578px; margin: -60px 0 0; }
+  .sunlit-table__story::before { height: 484px; background-position: center; }
+  .sunlit-table__story-copy { display: block; width: auto; margin: 0 20px; padding: 88px 0 0; }
+  .sunlit-table__desktop-story { display: none; }
+  .sunlit-table__story-title > p { font-size: 17px; }
+  .sunlit-table__story-title h3 { margin-top: 8px; font-size: 17px; line-height: 1.55; }
+  .sunlit-table__mobile-story { display: block; margin-top: 30px; font-size: 14px; line-height: 1.7; text-align: center; }
+  .sunlit-table__products { top: 325px; right: auto; left: 8.25%; width: 91.75%; gap: 4px; }
+  .sunlit-table__products a { aspect-ratio: 330 / 410; }
+  .sunlit-table__products a:hover img, .sunlit-table__products a:focus-visible img { transform: none; }
+
+  /* 모바일 Deep Blue Line 컬렉션 */
+  .deep-blue-section { padding-bottom: 0; }
+  .deep-blue__intro { display: flex; flex-direction: column; }
+  .deep-blue__intro-copy { order: 1; min-height: 406px; padding: 42px 20px 24px; }
+  .deep-blue__number { font-size: 15px; }
+  .deep-blue__tagline { margin-top: 24px; font-size: 15px; }
+  .deep-blue__intro-copy h2 { margin-top: 8px; font-size: 30px; line-height: 1.2; }
+  .deep-blue__description { margin-top: 26px; font-size: 14px; line-height: 1.72; }
+  .deep-blue__desktop-break { display: none; }
+  .deep-blue__hero-image { order: 2; width: 92.5%; height: 359px; border-bottom-left-radius: 0; border-bottom-right-radius: 22% 22%; }
+  .deep-blue__story { height: 594px; margin: -60px 0 0; }
+  .deep-blue__story::before { height: 537px; background-position: center; }
+  .deep-blue__story-copy { display: block; width: auto; margin: 0 20px; padding-top: 88px; }
+  .deep-blue__story-title { text-align: right; }
+  .deep-blue__story-title > p { font-size: 17px; }
+  .deep-blue__story-title h3 { margin-top: 8px; font-size: 17px; line-height: 1.55; }
+  .deep-blue__desktop-title, .deep-blue__desktop-story { display: none; }
+  .deep-blue__mobile-title { display: block; }
+  .deep-blue__mobile-story { display: block; margin-top: 30px; font-size: 14px; line-height: 1.7; text-align: center; }
+  .deep-blue__products { top: 325px; right: auto; left: 8.25%; width: 91.75%; gap: 4px; }
+  .deep-blue__products a:hover img, .deep-blue__products a:focus-visible img { transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .main-banner__track, .category-section__image, .category-section__more span, .brand-space__image-track { transition: none; }
+}
+
+/* 브랜드 공간 및 방문 안내 */
+.brand-space-section { position: relative; padding: 40px 0 0; background: var(--color-background); color: var(--color-body-text); }
+.brand-space__eyebrow { margin: 0 5.2%; font-size: 16px; line-height: 1.5; }
+.brand-space__tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); align-items: center; height: 80px; margin-top: 52px; border-bottom: 1px solid var(--color-brown); }
+.brand-space__tab { display: flex; align-items: center; justify-content: center; height: 100%; padding: 0; border: 0; border-bottom: 2px solid transparent; background: transparent; color: var(--color-brown); font-family: var(--font-manrope); font-size: clamp(22px, 1.8vw, 34px); font-weight: 400; letter-spacing: 0.02em; white-space: nowrap; cursor: pointer; transition: color 450ms ease, border-color 450ms ease; }
+.brand-space__tab--active { border-color: var(--color-navy); color: var(--color-navy); font-style: italic; font-weight: 600; }
+.brand-space__tab-mobile { display: none; }
+.brand-space__content { display: grid; grid-template-columns: minmax(0, 1.52fr) minmax(0, 1fr); gap: clamp(48px, 6.4vw, 110px); width: calc(100% - 200px); max-width: 1520px; margin: 52px auto 0; }
+.brand-space__image-wrap { position: relative; aspect-ratio: 850 / 560; overflow: hidden; border-radius: 30px; }
+.brand-space__image-track { display: flex; width: 100%; height: 100%; transition: transform 650ms cubic-bezier(0.22, 1, 0.36, 1), opacity 480ms ease; will-change: transform, opacity; }
+.brand-space__image-track.is-tab-transition { transition: none; opacity: 0; }
+.brand-space__image { flex: 0 0 100%; width: 100%; height: 100%; object-fit: cover; }
+.brand-space__image-arrow { position: absolute; top: 50%; z-index: 1; display: none; width: 52px; height: 52px; place-items: center; padding: 0; transform: translateY(-50%); border: 1px solid var(--color-muted-gray); border-radius: 50%; background: rgb(248 246 240 / 58%); color: var(--color-muted-gray); font-size: 26px; transition: border-color 300ms ease, background-color 300ms ease, color 300ms ease; }
+.brand-space__image-arrow--prev { left: 24px; }
+.brand-space__image-arrow--next { right: 24px; }
+.brand-space__explore { display: inline-flex; align-items: center; gap: 12px; padding-bottom: 7px; border-bottom: 1px solid var(--color-brown); color: var(--color-navy); font-size: 16px; }
+.brand-space__explore span { font-size: 1.2em; }
+.brand-space__explore--desktop { margin-top: 40px; }
+.brand-space__copy { min-width: 0; padding-top: 46px; transition: opacity 280ms ease, transform 280ms ease; }
+.brand-space-section.is-copy-changing .brand-space__copy { opacity: 0; transform: translateY(8px); }
+.brand-space__store-label { font-family: var(--font-ysabeau); font-size: 16px; font-weight: 700; }
+.brand-space__tagline { margin-top: 4px; font-size: 16px; }
+.brand-space__intro-copy h2 { margin-top: 24px; font-family: var(--font-italiana) !important; font-size: 38px; font-weight: 400; line-height: 1.2; }
+.brand-space__intro-copy h2 * { font-family: var(--font-italiana) !important; font-weight: 400; }
+.brand-space__description { margin-top: 38px; font-size: 16px; line-height: 1.9; }
+.brand-space-section:not(.is-store) .brand-space__intro-copy h2 { margin-top: 30px; }
+.brand-space__rule { display: none; height: 1px; margin-top: 84px; background: var(--color-brown); }
+.brand-space-section:not(.is-store) .brand-space__details { display: none; }
+.brand-space-section:not(.is-store) .brand-space__rule { display: block; }
+.brand-space-section:not(.is-store) .brand-space__explore--desktop { margin-top: 138px; }
+.brand-space-section[data-active-panel="news"] .brand-space__rule { margin-top: 72px; }
+.brand-space-section[data-active-panel="event"] .brand-space__rule,
+.brand-space-section[data-active-panel="membership"] .brand-space__rule { margin-top: 42px; }
+.brand-space-section:not(.is-store) .brand-space__image-arrow,
+.brand-space-section:not(.is-store) .brand-space__image-wrap > .brand-space__explore { display: none; }
+.brand-space__details { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 52px; padding-top: 38px; border-top: 1px solid var(--color-brown); }
+.brand-space__details div { min-width: 0; }
+.brand-space__details dt { font-family: var(--font-ysabeau); font-size: 14px; }
+.brand-space__details dd { margin-top: 8px; font-size: 14px; }
+.brand-space__image-wrap > .brand-space__explore { display: none; }
+
+@media (max-width: 1024px) {
+  .brand-space-section { padding: 53px 4.9% 0; }
+  .brand-space__eyebrow { margin-right: 0; margin-left: 0; font-size: 15px; }
+  .brand-space__tabs { height: 55px; margin-top: 56px; }
+  .brand-space__tab { font-size: clamp(19px, 2.4vw, 25px); }
+  .brand-space__content { display: flex; flex-direction: column; gap: 0; width: 100%; margin-top: 56px; }
+  .brand-space__copy { display: contents; }
+  .brand-space__intro-copy { order: 1; }
+  .brand-space__store-label { font-size: 16px; }
+  .brand-space__tagline { margin-top: 4px; font-size: 16px; }
+  .brand-space__intro-copy h2 { margin-top: 20px; font-size: 36px; }
+  .brand-space__description { display: none; }
+  .brand-space-section:not(.is-store) .brand-space__description { display: block; margin-top: 24px; font-size: 14px; line-height: 1.75; }
+  .brand-space__image-wrap { order: 2; width: 100%; margin-top: 48px; aspect-ratio: 924 / 560; border-radius: 24px; }
+  .brand-space__image-arrow { display: grid; }
+  .brand-space__image-wrap > .brand-space__explore { position: absolute; right: 15%; bottom: 22px; z-index: 2; display: inline-flex; color: var(--color-support-text); border-color: var(--color-support-text); }
+  .brand-space__details { order: 3; gap: 24px; margin-top: 22px; padding: 0; border: 0; text-align: center; }
+  .brand-space__details dt { font-size: 14px; }
+  .brand-space__details dd { margin-top: 10px; font-size: 14px; }
+  .brand-space__explore--desktop { display: none; }
+  .brand-space-section:not(.is-store) .brand-space__explore--desktop { display: inline-flex; order: 4; margin: 26px auto 0; }
+}
+
+@media (max-width: 600px) {
+  .brand-space-section { padding: 18px 20px 64px; }
+  .brand-space__eyebrow { margin-right: 0; margin-left: 0; font-size: 15px; }
+  .brand-space__tabs { height: 30px; margin-top: 23px; }
+  .brand-space__tab { font-size: 13px; letter-spacing: 0; }
+  .brand-space__tab-desktop { display: none; }
+  .brand-space__tab-mobile { display: inline; }
+  .brand-space__content { margin-top: 28px; }
+  .brand-space__store-label { font-size: 14px; }
+  .brand-space__tagline { margin-top: 4px; font-size: 14px; }
+  .brand-space__intro-copy h2 { margin-top: 18px; font-size: 30px; }
+  .brand-space__image-wrap { margin-top: 17px; aspect-ratio: 360 / 233; border-radius: 18px; }
+  .brand-space__image-arrow { width: 40px; height: 40px; font-size: 21px; }
+  .brand-space__image-arrow--prev { left: 12px; }
+  .brand-space__image-arrow--next { right: 12px; }
+  .brand-space__image-wrap > .brand-space__explore { display: none; }
+  .brand-space__details { gap: 10px; margin-top: 18px; }
+  .brand-space__details dt { font-size: 13px; }
+  .brand-space__details dd { margin-top: 7px; font-size: 12px; white-space: nowrap; }
+}
+
+/* 태블릿 캡처 폭에서 매장 소개를 세로로 배치합니다. */
+@media (min-width: 1025px) and (max-width: 1200px) {
+  .brand-space-section { padding: 53px 4.9% 0; }
+  .brand-space__tabs { height: 55px; margin-top: 56px; }
+  .brand-space__tab { font-size: clamp(19px, 2.4vw, 25px); }
+  .brand-space__content { display: flex; flex-direction: column; gap: 0; width: 100%; margin-top: 56px; }
+  .brand-space__copy { display: contents; }
+  .brand-space__intro-copy { order: 1; }
+  .brand-space__description { display: none; }
+  .brand-space-section:not(.is-store) .brand-space__description { display: block; margin-top: 18px; font-size: 13px; line-height: 1.7; }
+  .brand-space__image-wrap { order: 2; width: 100%; margin-top: 48px; aspect-ratio: 924 / 560; border-radius: 24px; }
+  .brand-space__image-arrow { display: grid; }
+  .brand-space__image-wrap > .brand-space__explore { position: absolute; right: 15%; bottom: 22px; z-index: 2; display: inline-flex; color: var(--color-support-text); border-color: var(--color-support-text); }
+  .brand-space__details { order: 3; gap: 24px; margin-top: 22px; padding: 0; border: 0; text-align: center; }
+  .brand-space__explore--desktop { display: none; }
+  .brand-space-section:not(.is-store) .brand-space__explore--desktop { display: inline-flex; order: 4; margin: 22px auto 0; }
+
+}
+
+/* 리뷰 및 인스타그램 */
+.review-section { padding-top: 198px; overflow: hidden; background: var(--color-background); color: var(--color-body-text); }
+.review-section__eyebrow { margin: 0 5.2% 6px; font-size: 16px; line-height: 1.5; }
+.review-section__bar { display: flex; align-items: center; justify-content: space-between; height: 104px; padding: 0 5.2%; background: var(--color-yellow); }
+.review-section__bar h2 { font-family: var(--font-italiana); font-size: clamp(44px, 3.7vw, 72px); font-weight: 400; letter-spacing: -0.035em; line-height: 1; }
+.review-section__bar > a { display: inline-flex; align-items: center; gap: 12px; padding-bottom: 5px; border-bottom: 1px solid currentColor; font-size: 16px; white-space: nowrap; }
+.review-section__bar > a span { font-size: 1.2em; }
+.review-section__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-areas: "creator story reader share" "slow food quote table"; grid-auto-rows: 480px; }
+.review-tile { position: relative; display: grid; min-width: 0; min-height: 0; place-items: center; overflow: hidden; text-align: center; }
+.review-tile img { width: 100%; height: 100%; object-fit: cover; transition: transform 450ms ease; }
+.review-tile:hover img, .review-tile:focus-visible img { transform: scale(1.035); }
+.review-tile--creator { grid-area: creator; }
+.review-tile--story { grid-area: story; display: flex; flex-direction: column; justify-content: center; gap: 14px; background: var(--color-navy); color: var(--color-support-text); }
+.review-tile--story > p { font-family: var(--font-italiana); font-size: clamp(48px, 3.8vw, 72px); font-weight: 400; line-height: 0.98; }
+.review-tile--story > span { font-family: var(--font-italiana); font-size: 17px; letter-spacing: 0.28em; }
+.review-tile--reader { grid-area: reader; }
+.review-tile--share { grid-area: share; background: #dedede; }
+.review-tile--share h3, .review-tile--quote h3 { font-family: var(--font-ysabeau); font-size: 17px; font-weight: 400; }
+.review-tile--share p { margin-top: 9px; font-size: 15px; }
+.review-tile--slow { grid-area: slow; background: #dedede; }
+.review-tile--slow p { font-family: var(--font-italiana); font-size: clamp(54px, 4.2vw, 78px); font-weight: 400; line-height: 0.98; }
+.review-tile--food { grid-area: food; }
+.review-tile--quote { grid-area: quote; background: #c8b5a3; }
+.review-tile--quote blockquote { margin-top: 42px; font-size: 16px; }
+.review-tile--quote > div > p { margin-top: 48px; font-size: 16px; }
+.review-tile--table { grid-area: table; }
+
+@media (max-width: 1024px) {
+  .review-section { padding-top: 0; }
+  .review-section__eyebrow { margin: 0 4.9% 38px; font-size: 15px; }
+  .review-section__bar { height: 104px; padding: 0 4.9%; }
+  .review-section__bar h2 { font-size: clamp(48px, 6.8vw, 70px); }
+  .review-section__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-areas: "creator story" "slow food" "reader share" "quote table"; grid-auto-rows: 480px; }
+  .review-tile--story > p { font-size: 72px; }
+  .review-tile--slow p { font-size: 72px; }
+}
+
+@media (max-width: 600px) {
+  .review-section { padding-top: 0; }
+  .review-section__eyebrow { display: none; }
+  .review-section__bar { height: 50px; padding: 0 20px; }
+  .review-section__bar h2 { font-size: 24px; letter-spacing: -0.04em; }
+  .review-section__bar > a { display: none; }
+  .review-section__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-areas: "creator story" "slow food"; grid-auto-rows: 200px; }
+  .review-tile--story > p { font-size: 40px; }
+  .review-tile--story { gap: 8px; }
+  .review-tile--story > span { font-size: 10px; letter-spacing: 0.23em; }
+  .review-tile--slow p { font-size: 42px; }
+  .review-tile--reader, .review-tile--share, .review-tile--quote, .review-tile--table { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .review-tile img { transition: none; }
+}
+
+/* 태블릿 캡처 폭에서 리뷰를 두 열로 배치합니다. */
+@media (min-width: 1025px) and (max-width: 1200px) {
+  .review-section { padding-top: 0; }
+  .review-section__eyebrow { margin: 0 4.9% 38px; font-size: 15px; }
+  .review-section__bar { height: 104px; padding: 0 4.9%; }
+  .review-section__bar h2 { font-size: clamp(48px, 6.8vw, 70px); }
+  .review-section__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-areas: "creator story" "slow food" "reader share" "quote table"; grid-auto-rows: 480px; }
+  .review-tile--story > p, .review-tile--slow p { font-size: 72px; }
+}
+
+/* 태블릿 폭에서 컬렉션 스토리와 제품 카드가 겹치지 않게 콘텐츠 흐름을 복구합니다. */
+@media (min-width: 601px) and (max-width: 1200px) {
+  .making-section__heading { font-size: clamp(34px, 5.2vw, 62px); white-space: normal; }
+
+  .soft-shore__intro { grid-template-columns: minmax(0, 0.45fr) minmax(0, 0.55fr); }
+  .soft-shore__hero-image { height: auto; aspect-ratio: 960 / 830; align-self: center; }
+  .soft-shore__intro-copy { min-width: 0; padding: clamp(34px, 5vw, 52px) clamp(20px, 4vw, 40px) clamp(30px, 4vw, 40px) clamp(26px, 5vw, 52px); }
+  .soft-shore__tagline { margin-top: clamp(24px, 3vw, 34px); }
+  .soft-shore__description { margin-top: clamp(24px, 3vw, 34px); line-height: 1.8; }
+
+  .sunlit-table__intro { grid-template-columns: minmax(0, 0.55fr) minmax(0, 0.45fr); }
+  .sunlit-table__hero-image { height: auto; aspect-ratio: 960 / 930; align-self: center; }
+  .sunlit-table__intro-copy { min-width: 0; padding: clamp(34px, 5vw, 52px) clamp(20px, 4vw, 40px) clamp(30px, 4vw, 40px) clamp(26px, 5vw, 52px); }
+  .sunlit-table__tagline { margin-top: clamp(24px, 3vw, 34px); }
+  .sunlit-table__description { margin-top: clamp(24px, 3vw, 34px); line-height: 1.75; }
+
+  .deep-blue__intro { grid-template-columns: minmax(0, 0.45fr) minmax(0, 0.55fr); }
+  .deep-blue__hero-image { height: auto; aspect-ratio: 960 / 930; align-self: center; }
+  .deep-blue__intro-copy { min-width: 0; padding: clamp(34px, 5vw, 52px) clamp(20px, 4vw, 40px) clamp(30px, 4vw, 40px) clamp(26px, 5vw, 52px); }
+  .deep-blue__tagline { margin-top: clamp(24px, 3vw, 34px); }
+  .deep-blue__description { margin-top: clamp(24px, 3vw, 34px); line-height: 1.75; }
+
+  .soft-shore__intro-copy h2,
+  .sunlit-table__intro-copy h2,
+  .deep-blue__intro-copy h2 { font-size: clamp(30px, 4.2vw, 46px); white-space: normal; }
+
+  .soft-shore__story,
+  .sunlit-table__story,
+  .deep-blue__story { margin-top: clamp(-60px, -4vw, -24px); }
+
+  .soft-shore__story,
+  .sunlit-table__story,
+  .deep-blue__story { height: auto; min-height: 535px; padding-bottom: 0; }
+
+  .soft-shore__story::before,
+  .sunlit-table__story::before,
+  .deep-blue__story::before { top: 0; bottom: 78px; height: auto; }
+
+  .soft-shore__story-copy,
+  .sunlit-table__story-copy,
+  .deep-blue__story-copy { width: calc(100% - 64px); margin: 0 auto; padding-top: 112px; }
+
+  .soft-shore__story-copy,
+  .deep-blue__story-copy { grid-template-columns: minmax(0, 0.38fr) minmax(0, 0.62fr); }
+  .sunlit-table__story-copy { grid-template-columns: minmax(0, 0.65fr) minmax(0, 0.35fr); }
+
+  .soft-shore__products,
+  .sunlit-table__products,
+  .deep-blue__products { position: relative; top: auto; right: auto; left: auto; width: 58%; margin-top: 44px; }
+  .soft-shore__products,
+  .deep-blue__products { margin-right: 9.5%; margin-left: auto; }
+  .sunlit-table__products { margin-right: auto; margin-left: 10%; }
+}
+
+/* 터치 기기 카테고리 카드 */
+@media (hover: none), (pointer: coarse) {
+  .category-section__card { border-radius: 16px; }
+  .category-section__card:hover .category-section__image { transform: none; }
+  .category-section__image { transition: none; }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+

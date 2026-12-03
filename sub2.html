@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BAY EDIT의 시즌 프로모션과 여름 컬렉션을 만나보세요.">
+  <title>Promotion | BAY EDIT</title>
+  <link rel="icon" type="image/svg+xml" href="bayedit_images/bayedit_favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Italiana&family=Manrope:wght@200..800&family=Ysabeau:wght@400;600&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/sub2.css">
+  <script src="js/common.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js" defer></script>
+  <script src="js/sub2.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">본문 바로가기</a>
+  <!-- 헤더 및 전체 메뉴 -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <button class="site-header__menu-button" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="site-primary-nav"></button>
+      <nav class="site-header__nav site-header__nav--primary" id="site-primary-nav" aria-label="주요 메뉴">
+        <div class="site-header__item">
+          <a class="site-header__link" href="sub1.html">Shop</a>
+          <div class="site-header__submenu" aria-label="Shop 하위 메뉴">
+            <ul class="site-header__submenu-list">
+              <li><a href="sub1.html#bowls">Bowls</a></li>
+              <li><a href="sub1.html#plates">Plates</a></li>
+              <li><a href="sub1.html#mugs">Mugs</a></li>
+              <li><a href="sub1.html#cutlery">Cutlery</a></li>
+              <li><a href="sub1.html#all">All</a></li>
+            </ul>
+            <ul class="site-header__submenu-utility">
+              <li><a href="#order">주문조회</a></li>
+              <li><a href="#mypage">마이페이지</a></li>
+              <li><a href="#login">로그인/회원가입</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="site-header__item">
+          <a class="site-header__link" href="sub2.html" aria-current="page">Promotion</a>
+          <div class="site-header__submenu" aria-label="Promotion 하위 메뉴">
+            <ul class="site-header__submenu-list">
+              <li><a href="sub2.html#event">Event</a></li>
+              <li><a href="sub2.html#membership">Membership</a></li>
+              <li><a href="sub2.html#review">Review</a></li>
+            </ul>
+            <ul class="site-header__submenu-utility">
+              <li><a href="#order">주문조회</a></li>
+              <li><a href="#mypage">마이페이지</a></li>
+              <li><a href="#login">로그인/회원가입</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="site-header__item">
+          <a class="site-header__link" href="sub3.html">About</a>
+          <div class="site-header__submenu" aria-label="About 하위 메뉴">
+            <ul class="site-header__submenu-list">
+              <li><a href="sub3.html#our-story">Our story</a></li>
+              <li><a href="sub3.html#visit">Visit</a></li>
+            </ul>
+            <ul class="site-header__submenu-utility">
+              <li><a href="#order">주문조회</a></li>
+              <li><a href="#mypage">마이페이지</a></li>
+              <li><a href="#login">로그인/회원가입</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <a class="site-header__logo" href="index.html" aria-label="BAY EDIT 홈"><img class="site-header__logo-image" src="images/bay-edit-logo.svg" alt=""></a>
+      <nav class="site-header__nav site-header__nav--utility" aria-label="계정 및 쇼핑 메뉴">
+        <a class="site-header__link" href="#account">Account</a>
+        <a class="site-header__link" href="#search">Search</a>
+        <a class="site-header__link" href="#cart">Cart</a>
+      </nav>
+    </div>
+  </header>
+  <!-- 메인 콘텐츠 -->
+  <main id="main-content" class="promotion-page">
+    <!-- 프로모션 메인 배너 -->
+    <section class="promotion-hero" aria-labelledby="promotion-title">
+      <h1 class="promotion-hero__title" id="promotion-title">PROMOTION</h1>
+    </section>
+
+    <!-- 시즌 프로모션 소개 -->
+    <section class="promotion-season" id="event" aria-labelledby="season-heading">
+      <div class="promotion-season__intro">
+        <p class="promotion-season__eyebrow">SEASONS EVENTS</p>
+        <h2 class="promotion-season__heading" id="season-heading">Summer,<br>Served Beautifully.</h2>
+        <p class="promotion-season__description">여름의 빛과 색을 담은 테이블웨어로 일상에 새로운 계절의 감각을 더해보세요.<br>BAY EDIT가 제안하는 여름 테이블 컬렉션과 특별한 시즌 프로모션을 만나보세요.</p>
+      </div>
+      <article class="promotion-card">
+        <a class="promotion-card__image-link" href="sub1.html" aria-label="여름 테이블 컬렉션 보기">
+          <img class="promotion-card__image" src="bayedit_images/banner_image/summer1.jpg" alt="여름 햇살 아래 테이블웨어와 식사를 즐기는 사람들">
+        </a>
+        <h3 class="promotion-card__title">A Table Full of Summer.</h3>
+        <p class="promotion-card__description">햇살 가득한 여름날,<br>특별한 테이블웨어와 함께하는 여유로운 식탁을 제안합니다.</p>
+        <a class="promotion-card__link" href="sub1.html">VIEW COLLECTION <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="promotion-card">
+        <a class="promotion-card__image-link" href="sub1.html" aria-label="시즌 한정 컬렉션 보기">
+          <img class="promotion-card__image" src="bayedit_images/banner_image/summer2.jpg" alt="레몬과 블루 스트라이프 테이블웨어로 꾸민 여름 테이블">
+        </a>
+        <h3 class="promotion-card__title">A Little Something Special.</h3>
+        <p class="promotion-card__description">여름의 즐거움을 더해 줄,<br>시즌 한정 혜택을 특별한 기간 동안 만나보세요.</p>
+        <a class="promotion-card__link" href="sub1.html">VIEW COLLECTION <span aria-hidden="true">→</span></a>
+      </article>
+    </section>
+
+    <!-- 멤버십 혜택 소개 -->
+    <section class="membership-overview" id="membership" aria-labelledby="membership-heading">
+      <div class="membership-overview__feature">
+        <img class="membership-overview__image" src="bayedit_images/packaging/full_package.jpg" alt="BAY EDIT의 선물 상자와 쇼핑백, 브랜드 패키지">
+        <div class="membership-overview__copy">
+          <p class="membership-overview__eyebrow">MEMBERSHIP BENEFITS</p>
+          <h2 class="membership-overview__heading" id="membership-heading">More Benefits, More Joy.</h2>
+          <p class="membership-overview__description">BAY EDIT과 함께하는 일상이 더욱 특별해지도록,<br>BAY EDIT 회원만을 위한 다양한 혜택을 준비했습니다.<br>가입부터 구매, 그리고 특별한 선물까지<br>BAY EDIT 멤버십의 즐거움을 경험해 보세요.</p>
+          <a class="membership-overview__link" href="#membership-perks">EXPLORE MEMBERSHIP <span aria-hidden="true">⟶</span></a>
+        </div>
+      </div>
+
+      <div class="membership-perks" id="membership-perks">
+        <h3 class="membership-perks__eyebrow">EXCLUSIVE MEMBER PERKS</h3>
+        <div class="membership-perks__grid">
+          <article class="membership-perk">
+            <img class="membership-perk__image" src="bayedit_images/packaging/membership1.jpg" alt="첫 구매 10% 할인 웰컴 쿠폰">
+            <h4 class="membership-perk__title">Welcome Benefit</h4>
+            <p class="membership-perk__description">BAY EDIT의 첫 시작을 함께해 주시는 신규 회원님에게<br>특별한 가입 적립금과 첫 구매 혜택을 제공합니다.</p>
+          </article>
+          <article class="membership-perk">
+            <img class="membership-perk__image" src="bayedit_images/packaging/membership2.jpg" alt="BAY EDIT 무료 배송 혜택">
+            <h4 class="membership-perk__title">Free Shipping</h4>
+            <p class="membership-perk__description">BAY EDIT에서의 구매가 더 큰 즐거움으로 이어지도록,<br>20만원 이상 구매 시 무료배송을 제공합니다.</p>
+          </article>
+          <article class="membership-perk">
+            <img class="membership-perk__image" src="bayedit_images/packaging/membership3.jpg" alt="회원에게 드리는 BAY EDIT 선물 패키지">
+            <h4 class="membership-perk__title">Members Gift</h4>
+            <p class="membership-perk__description">특별한 구매에 감사의 마음을 담아,<br>구매 금액에 따라 다양한 사은품을 준비했습니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 리뷰 이벤트 소개 -->
+    <section class="review-event" id="review" aria-labelledby="review-event-heading">
+      <div class="review-event__intro">
+        <div class="review-event__products">
+          <img src="bayedit_images/banner_image/free_gift.jpg" alt="리뷰 이벤트 선물인 딥 블루 라인 커피잔 세트" loading="lazy">
+        </div>
+        <div class="review-event__copy">
+          <p class="review-event__eyebrow"><span>REVIEW EVENT</span></p>
+          <h2 class="review-event__heading" id="review-event-heading">Monthly Best Review</h2>
+          <p class="review-event__description">매월 정성스러운 리뷰를 남겨주신 고객님 중<br>베스트 리뷰 한 분을 선정하여<br><strong>DEEP BLUE LINE 커피잔 세트(2인조)</strong>를 선물로 드립니다.</p>
+        </div>
+      </div>
+
+      <div class="review-event__details">
+        <div class="review-event__banner-copy">
+          <h3>Share Your<br>Real Review!</h3>
+        </div>
+        <div class="review-event__phone" aria-label="고객 리뷰 예시">
+          <div class="review-event__phone-screen">
+            <div class="review-event__status"><span>12:30</span></div>
+            <div class="review-event__review-meta"><span>★★★★★ 5.0</span><span>ji***　|　2026.11.16</span></div>
+            <img class="review-event__review-photo" src="bayedit_images/banner_image/phone_rivew.jpg" alt="꽃 모양 그릇에 담긴 파스타 리뷰 사진" loading="lazy">
+            <p class="review-event__review-title">테이블이 더 특별해졌어요!</p>
+            <p class="review-event__review-text">곡선이 정말 예쁘고, 생각보다 크기가 넉넉해서 파스타나 샐러드 담기 좋아요. 어떤 음식도 더 맛있어 보여요.</p>
+            <p class="review-event__tags">#파스타볼　 #플레이팅　 #테이블웨어</p>
+          </div>
+          <img class="review-event__phone-frame" src="bayedit_images/phone_mockup_transparent222.jpg" alt="" aria-hidden="true" loading="lazy">
+        </div>
+        <dl class="review-event__rules">
+          <div><dt>이벤트 대상</dt><dd>상품 구매 후, 작성 기간 내<br>리뷰 업로드 한 멤버십회원</dd></div>
+          <div><dt>선정 인원</dt><dd>매월 1명</dd></div>
+          <div><dt>작성 기간</dt><dd>매월 1일 ~ 말일<br>*매월 1일 신규 이벤트 다시 시작</dd></div>
+          <div><dt>당첨 선물</dt><dd>BAY EDIT의 DEEP BLUE LINE<br>커피잔 세트(2인조)</dd></div>
+          <div><dt>이벤트 발표</dt><dd>매월 익월 첫 째주,<br>당첨자게시판 발표 후 개별 안내</dd></div>
+        </dl>
+        <a class="review-event__button" href="sub1.html#review">리뷰 작성하러 가기 <span aria-hidden="true">⟶</span></a>
+      </div>
+
+      <!-- 리뷰 이벤트 유의사항 -->
+      <aside class="review-event__notice" aria-labelledby="review-notice-heading">
+        <h3 id="review-notice-heading">유의사항</h3>
+        <ul>
+          <li>본 이벤트는 BAY EDIT 회원 대상 프로모션입니다. (주문 건당 1회 작성 가능)</li>
+          <li>기간 내 리뷰 업로드를 완료한 고객님에 한하여 발송됩니다.</li>
+          <li>고객 회원 정보 미입력으로 인해 발송되지 않았을 경우, 재발송이 어려울 수 있는 점 양해 부탁드립니다.</li>
+          <li>리뷰 작성 후 주문 취소, 반품 시 경품이 지급되지 않습니다.</li>
+        </ul>
+      </aside>
+    </section>
+
+    <!-- 고객 리뷰 갤러리 -->
+    <section class="real-moments" aria-labelledby="real-moments-heading">
+      <div class="real-moments__heading-wrap">
+        <div>
+          <h2 id="real-moments-heading">REAL MOMENTS</h2>
+          <p>일상 속 BAY EDIT, 고객들의 테이블 이야기</p>
+        </div>
+        <div class="real-moments__controls" aria-label="리뷰 이미지 슬라이드 제어">
+          <button class="real-moments__arrow" type="button" data-real-moments-prev aria-label="이전 리뷰 이미지" disabled>‹</button>
+          <button class="real-moments__arrow" type="button" data-real-moments-next aria-label="다음 리뷰 이미지">›</button>
+        </div>
+      </div>
+      <div class="real-moments__viewport" data-real-moments-viewport tabindex="0" aria-label="BAY EDIT 고객 리뷰 사진, 좌우 방향키 또는 스와이프로 이동">
+        <ul class="real-moments__track" data-real-moments-track>
+          <li class="real-moments__slide"><img src="bayedit_images/banner_image/real_review1.jpg" alt="BAY EDIT 테이블웨어에 담긴 요리와 꽃" loading="lazy" draggable="false"></li>
+          <li class="real-moments__slide"><img src="bayedit_images/banner_image/real_review2.jpg" alt="노란 테이블웨어로 차린 아침 식탁" loading="lazy" draggable="false"></li>
+          <li class="real-moments__slide"><img src="bayedit_images/banner_image/real_review3.jpg" alt="딥 블루 라인 커피잔과 디저트" loading="lazy" draggable="false"></li>
+          <li class="real-moments__slide"><img src="bayedit_images/banner_image/real_review4.jpg" alt="블루 커트러리와 냅킨으로 꾸민 테이블" loading="lazy" draggable="false"></li>
+          <li class="real-moments__slide"><img src="bayedit_images/banner_image/real_review5.jpg" alt="블루 접시에 담긴 신선한 샐러드" loading="lazy" draggable="false"></li>
+          <li class="real-moments__slide"><img src="bayedit_images/banner_image/real_review6.jpg" alt="BAY EDIT 테이블웨어를 활용한 고객 식탁 사진 6" loading="lazy" draggable="false"></li>
+          <li class="real-moments__slide"><img src="bayedit_images/banner_image/real_review7.jpg" alt="BAY EDIT 테이블웨어를 활용한 고객 식탁 사진 7" loading="lazy" draggable="false"></li>
+          <li class="real-moments__slide"><img src="bayedit_images/banner_image/real_review8.jpg" alt="BAY EDIT 테이블웨어를 활용한 고객 식탁 사진 8" loading="lazy" draggable="false"></li>
+          <li class="real-moments__slide"><img src="bayedit_images/banner_image/real_review9.jpg" alt="BAY EDIT 테이블웨어를 활용한 고객 식탁 사진 9" loading="lazy" draggable="false"></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <!-- 푸터 -->
+  <footer class="site-footer" id="site-footer">
+    <nav class="site-footer__nav" aria-label="푸터 메뉴">
+      <div class="site-footer__column">
+        <h2>POLICY</h2>
+        <ul>
+          <li><a href="#terms">이용약관</a></li>
+          <li><a href="#privacy">개인정보처리방침</a></li>
+          <li><a href="#legal-notice">법적고지</a></li>
+          <li><a href="#video-policy">영상정보처리기기 운영/관리 방침</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__column">
+        <h2>CS</h2>
+        <ul>
+          <li><a href="#notice">공지사항</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">1:1문의</a></li>
+          <li><a href="#wholesale">대량구매</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__column">
+        <h2>SOCIALS</h2>
+        <ul>
+          <li><a href="https://www.instagram.com/">INSTAGRAM</a></li>
+          <li><a href="https://www.youtube.com/">YOUTUBE</a></li>
+          <li><a href="#visit-us">STORES</a></li>
+        </ul>
+      </div>
+    </nav>
+    <div class="site-footer__legal">
+      <p>본 사이트의 컨텐츠는 저작권법의 보호를 받는 바, 상업적 목적의 무단전재, 복사, 배포 등을 금합니다.</p>
+      <p>사업자 등록번호 : 123-45-67890 통신판매번호 : 2026-베이이디트-1230 BAYEDIT 고객센터 1500-1234</p>
+      <p class="site-footer__copyright">COPYRIGHT © BAYEDITBUSAN ALL RIGHTS RESERVED.</p>
+    </div>
+    <a class="site-footer__wordmark" href="index.html" aria-label="BAY EDIT 홈">BAY EDIT</a>
+  </footer>
+</body>
+</html>

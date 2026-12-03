@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BAY EDIT - 바다의 감성을 담은 테이블웨어">
+  <title>BAY EDIT</title>
+  <link rel="icon" type="image/svg+xml" href="bayedit_images/bayedit_favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Italiana&family=Manrope:wght@400;500;600;700&family=Ysabeau:wght@400;600&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/common.css?v=brand-space-arrows-1">
+  <link rel="stylesheet" href="css/main.css?v=category-mobile-images-2">
+  <script src="js/common.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js" defer></script>
+  <script src="js/main.js?v=brand-space-live-tabs-3" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">본문 바로가기</a>
+
+  <!-- 헤더 및 전체 메뉴 -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <button class="site-header__menu-button" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="site-primary-nav"></button>
+      <nav class="site-header__nav site-header__nav--primary" id="site-primary-nav" aria-label="주요 메뉴">
+        <div class="site-header__item">
+          <a class="site-header__link" href="sub1.html">Shop</a>
+          <div class="site-header__submenu" aria-label="Shop 하위 메뉴">
+            <ul class="site-header__submenu-list">
+              <li><a href="sub1.html#bowls">Bowls</a></li>
+              <li><a href="sub1.html#plates">Plates</a></li>
+              <li><a href="sub1.html#mugs">Mugs</a></li>
+              <li><a href="sub1.html#cutlery">Cutlery</a></li>
+              <li><a href="sub1.html#all">All</a></li>
+            </ul>
+            <ul class="site-header__submenu-utility">
+              <li><a href="#order">주문조회</a></li>
+              <li><a href="#mypage">마이페이지</a></li>
+              <li><a href="#login">로그인/회원가입</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="site-header__item">
+          <a class="site-header__link" href="sub2.html">Promotion</a>
+          <div class="site-header__submenu" aria-label="Promotion 하위 메뉴">
+            <ul class="site-header__submenu-list">
+              <li><a href="sub2.html#event">Event</a></li>
+              <li><a href="sub2.html#membership">Membership</a></li>
+              <li><a href="sub2.html#review">Review</a></li>
+            </ul>
+            <ul class="site-header__submenu-utility">
+              <li><a href="#order">주문조회</a></li>
+              <li><a href="#mypage">마이페이지</a></li>
+              <li><a href="#login">로그인/회원가입</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="site-header__item">
+          <a class="site-header__link" href="sub3.html">About</a>
+          <div class="site-header__submenu" aria-label="About 하위 메뉴">
+            <ul class="site-header__submenu-list">
+              <li><a href="sub3.html#our-story">Our story</a></li>
+              <li><a href="sub3.html#visit">Visit</a></li>
+            </ul>
+            <ul class="site-header__submenu-utility">
+              <li><a href="#order">주문조회</a></li>
+              <li><a href="#mypage">마이페이지</a></li>
+              <li><a href="#login">로그인/회원가입</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <a class="site-header__logo" href="index.html" aria-label="BAY EDIT 홈"><img class="site-header__logo-image" src="images/bay-edit-logo.svg" alt=""></a>
+      <nav class="site-header__nav site-header__nav--utility" aria-label="계정 및 쇼핑 메뉴">
+        <a class="site-header__link" href="#account">Account</a>
+        <a class="site-header__link" href="#search">Search</a>
+        <a class="site-header__link" href="#cart">Cart</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 메인 콘텐츠 -->
+  <main id="main-content">
+    <!-- 메인 배너 -->
+    <section class="main-banner" aria-label="메인 배너">
+      <div class="main-banner__viewport">
+        <div class="main-banner__track">
+          <article class="main-banner__slide main-banner__slide--guarantee" data-banner-slide>
+            <img class="main-banner__image" src="bayedit_images/banner_image/mainbanner2.jpg" alt="바다가 보이는 창가에서 BAY EDIT 신문을 읽는 여성">
+            <div class="main-banner__copy main-banner__copy--left">
+              <h2>GUARANTEE</h2>
+              <p class="main-banner__headline">파손상품 보증제도</p>
+              <p>런칭 기념 고객사랑의 작은 보답</p>
+              <a class="main-banner__link" href="#service">자세히 보기 <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="main-banner__slide main-banner__slide--benefit" data-banner-slide>
+            <img class="main-banner__image" src="bayedit_images/banner_image/mainbanner1.jpg" alt="바다를 바라보며 BAY EDIT 테이블웨어와 함께하는 여유로운 시간">
+            <div class="main-banner__copy">
+              <h1>Now, Reward Points</h1>
+              <p>공식몰 구매 고객에게만 드리는 특별한 혜택</p>
+              <ul class="main-banner__benefits">
+                <li>신규 회원 마일리지 5,000점 적립</li>
+                <li>모든 회원 구매 금액의 10% 적립</li>
+              </ul>
+              <a class="main-banner__link" href="#promotion">회원가입하기 <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="main-banner__controls" aria-label="배너 슬라이드 조작">
+        <div class="main-banner__pagination" aria-label="배너 페이지"></div>
+      </div>
+    </section>
+
+    <!-- 카테고리 -->
+    <section class="category-section" aria-labelledby="category-heading">
+      <div class="category-section__top">
+        <p class="category-section__eyebrow">CATEGORY</p>
+        <h2 class="category-section__heading" id="category-heading">SHOP BY CATEGORY</h2>
+        <p class="category-section__description">취향에 맞는 테이블웨어를 카테고리별로 만나보세요.</p>
+        <a class="category-section__more" href="#all">VIEW MORE <span aria-hidden="true">⟶</span></a>
+      </div>
+      <ul class="category-section__list">
+        <li><a class="category-section__card" href="#plates"><picture><source media="(max-width: 1024px)" srcset="bayedit_images/deep_blue_line/deep_blue_dinner_plate_white.jpg"><img class="category-section__image" src="bayedit_images/deep_blue_line/deep_blue_dinner_plate_white.jpg" alt="블루 라인 디테일의 플레이트" loading="lazy"></picture><span class="category-section__label">PLATES</span></a></li>
+        <li><a class="category-section__card" href="#bowls"><picture><source media="(max-width: 1024px)" srcset="bayedit_images/soft_shore/soft_shore_sauce_bowl_white.jpg"><img class="category-section__image" src="bayedit_images/soft_shore/soft_shore_sauce_bowl_white.jpg" alt="햇살을 머금은 세라믹 볼" loading="lazy"></picture><span class="category-section__label">BOWLS</span></a></li>
+        <li><a class="category-section__card" href="#mugs"><picture><source media="(max-width: 1024px)" srcset="bayedit_images/sunlit_table/sunlit_table_mug_white.jpg"><img class="category-section__image" src="bayedit_images/sunlit_table/sunlit_table_mug_white.jpg" alt="BAY EDIT 문구가 담긴 머그컵" loading="lazy"></picture><span class="category-section__label">CUPS</span></a></li>
+        <li><a class="category-section__card" href="#cutlery"><picture><source media="(max-width: 1024px)" srcset="bayedit_images/cutlery/cutlery_3.jpg"><img class="category-section__image" src="bayedit_images/cutlery/cutlery_3.jpg" alt="내추럴한 패브릭 위에 놓인 커트러리" loading="lazy"></picture><span class="category-section__label">CUTLERY</span></a></li>
+      </ul>
+    </section>
+
+    <!-- 제작 과정 및 해안 영감 -->
+    <section class="making-section" aria-label="BAY EDIT 제작 과정과 디자인 영감">
+      <div class="making-section__stage">
+        <div class="making-section__panel">
+          <div class="making-section__inner">
+            <div class="making-section__intro">
+              <p class="making-section__eyebrow">OUR PROCESS</p>
+              <h2 class="making-section__heading">THE ART OF MAKING</h2>
+              <p class="making-section__description">
+                <span class="making-section__desktop-copy">
+                  자연에서 발견한 형태와 색을 일상으로 이어지는 디자인<br>
+                  자연의 소재와 형태, 섬세한 디테일과 색감에 대한 고민을 통해<br>
+                  BAY EDIT만의 디자인을 만들어갑니다.
+                </span>
+                <span class="making-section__mobile-copy">자연에서 발견한 형태와 색을 일상으로 이어지는<br>BAY EDIT만의 디자인을 만들어갑니다.</span>
+              </p>
+              <a class="making-section__story-link" href="#our-story">DISCOVER OUR STORY <span aria-hidden="true">⟶</span></a>
+            </div>
+            <ul class="making-section__steps">
+              <li class="making-section__step">
+                <img src="bayedit_images/production_process/04_pc_making_1.jpg" alt="도예가가 흙의 질감과 형태를 살피며 반죽하는 모습" loading="lazy">
+                <span class="making-section__step-label" aria-hidden="true">MATERIAL</span>
+                <div class="making-section__step-copy"><h3>소재의 발견</h3><p>소재가 가진 고유한 색과 표면의 질감을 살펴 제품의 분위기와 사용감을 구체화합니다.</p></div>
+              </li>
+              <li class="making-section__step">
+                <img src="bayedit_images/production_process/04_pc_making_2.jpg" alt="물레 위에서 흙으로 그릇의 형태를 빚는 모습" loading="lazy">
+                <span class="making-section__step-label" aria-hidden="true">FORM</span>
+                <div class="making-section__step-copy"><h3>형태의 탐구</h3><p>해안의 풍경에서 영감을 얻은 곡선과 실루엣을 일상에 어우러지는 형태로 발전시킵니다.</p></div>
+              </li>
+              <li class="making-section__step">
+                <img src="bayedit_images/production_process/04_pc_making_3.jpg" alt="도구로 도자기 표면의 섬세한 디테일을 다듬는 모습" loading="lazy">
+                <span class="making-section__step-label" aria-hidden="true">DETAIL</span>
+                <div class="making-section__step-copy"><h3>디테일의 완성</h3><p>가장자리의 마감과 표면의 작은 굴곡까지 전체적인 형태와 조화를 이루도록 세심하게 다듬습니다.</p></div>
+              </li>
+              <li class="making-section__step">
+                <img src="bayedit_images/production_process/04_pc_making_4.jpg" alt="도자기에 노란색 유약을 발라 색을 입히는 모습" loading="lazy">
+                <span class="making-section__step-label" aria-hidden="true">COLOR</span>
+                <div class="making-section__step-copy"><h3>색채의 조화</h3><p>바다와 모래, 햇살에서 영감을 얻은 색을 조합해 컬렉션마다 고유한 분위기를 완성합니다.</p></div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="making-section__inspiration">
+        <h2>INSPIRED BY THE COAST</h2>
+        <ul class="making-section__inspiration-list">
+          <li class="making-section__inspiration-card">
+            <img src="bayedit_images/production_process/youngdo.jpg" alt="영도의 바다와 해안 절벽 풍경" loading="lazy">
+            <div><h3>NATURE &amp; INSPIRATION</h3><p>바다와 해안의 풍경에서 발견한 색과 형태</p></div>
+          </li>
+          <li class="making-section__inspiration-card">
+            <img src="bayedit_images/production_process/design_sketch.jpg" alt="테이블웨어 스케치와 색상 샘플을 놓고 디자인하는 모습" loading="lazy">
+            <div><h3>DESIGN &amp; OBJECTS</h3><p>자연의 영감을 BAY EDIT만의 오브제로 재해석합니다</p></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Soft Shore 컬렉션 -->
+    <section class="soft-shore-section" aria-labelledby="soft-shore-heading">
+      <div class="soft-shore__intro">
+        <img class="soft-shore__hero-image" src="bayedit_images/banner_image/tableware_full_soft_shore.jpg" alt="햇살이 비치는 테이블에 놓인 Soft Shore 테이블웨어" loading="lazy">
+        <div class="soft-shore__intro-copy">
+          <p class="soft-shore__number">01 / COLLECTION</p>
+          <p class="soft-shore__tagline">자연이 빚어낸 곡선</p>
+          <h2 id="soft-shore-heading">SOFT SHORE</h2>
+          <p class="soft-shore__description">
+            자연의 곡선과 해안의 풍경에서 영감을 얻은<br class="soft-shore__desktop-break">
+            유기적인 형태의 테이블웨어 컬렉션입니다.<br class="soft-shore__desktop-break">
+            부드러운 실루엣과 섬세한 질감으로<br class="soft-shore__desktop-break">
+            일상의 테이블에 자연스러운 아름다움을 더합니다.
+          </p>
+        </div>
+      </div>
+      <div class="soft-shore__story">
+        <div class="soft-shore__story-copy">
+          <div class="soft-shore__story-title"><p>「DESIGN STORY」</p><h3>THE BEAUTY<br>OF<br>NATURAL FORMS</h3></div>
+          <div class="soft-shore__story-description">
+            <div class="soft-shore__desktop-story">
+              <p>오랜 시간 파도와 바람이 빚어낸 해안의 풍경에는 저마다의 고유한 형태와 질감이 담겨 있습니다.<br>BAY EDIT는 자연이 만들어낸 부드러운 곡선과 불규칙한 굴곡에 주목했습니다.</p>
+              <p>조개껍질의 유려한 실루엣과 자연스러운 입체감을 제품에 녹여내어,<br>기능적인 테이블웨어를 넘어 일상에 오래도록 머무는 아름다운 오브제를 제안합니다.</p>
+            </div>
+            <p class="soft-shore__mobile-story">자연이 빚어낸 곡선과 불규칙한 아름다움.<br>BAY EDIT는 해안의 풍경을 담아<br>일상에 특별한 감성을 더하는 테이블웨어를 제안합니다.</p>
+          </div>
+        </div>
+        <ul class="soft-shore__products" aria-label="Soft Shore 컬렉션 제품">
+          <li><a class="soft-shore__product-card" href="#shop" aria-label="Shell plate S 자세히 보기"><img src="bayedit_images/soft_shore/soft_shore_side_plate_white.jpg" alt="조개 모양의 아이보리 Shell plate S" loading="lazy"><span class="soft-shore__product-hover"><span class="soft-shore__product-name">Shell plate S</span><span>바다의 곡선을 담은 조개 형태의 플레이트</span><span>24,000원</span><span class="soft-shore__product-link">자세히 보기 <span aria-hidden="true">⟶</span></span></span></a></li>
+          <li><a class="soft-shore__product-card" href="#shop" aria-label="Soft Shore 블루 컵 자세히 보기"><img src="bayedit_images/soft_shore/soft_shore_mug_blue.jpg" alt="물결 형태의 파란색 세라믹 컵" loading="lazy"></a></li>
+          <li><a class="soft-shore__product-card" href="#shop" aria-label="Soft Shore 풋볼 자세히 보기"><img src="bayedit_images/soft_shore/soft_shore_sauce_bowl_white.jpg" alt="부드러운 곡선의 아이보리 풋볼" loading="lazy"></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Sunlit Table 컬렉션 -->
+    <section class="sunlit-table-section" aria-labelledby="sunlit-table-heading">
+      <div class="sunlit-table__intro">
+        <div class="sunlit-table__intro-copy">
+          <p class="sunlit-table__number">02 / COLLECTION</p>
+          <p class="sunlit-table__tagline">햇살과 바다가 만나는 색</p>
+          <h2 id="sunlit-table-heading">SUNLIT TABLE</h2>
+          <p class="sunlit-table__description">
+            바다의 청량한 푸른빛과 햇살을 머금은 따뜻한 옐로에서 영감을 얻었습니다.<br class="sunlit-table__desktop-break">
+            서로 다른 두 가지 색감이 조화롭게 어우러져<br class="sunlit-table__desktop-break">
+            테이블 위에 산뜻하면서도 편안한 분위기를 만들어냅니다.<br class="sunlit-table__desktop-break">
+            익숙한 일상의 식사에 작은 즐거움과 새로운 활기를 더하는 컬렉션입니다.
+          </p>
+        </div>
+        <img class="sunlit-table__hero-image" src="bayedit_images/banner_image/tableware_full_coastal_stripe.jpg" alt="블루와 옐로 테이블웨어로 차린 햇살 가득한 식탁" loading="lazy">
+      </div>
+      <div class="sunlit-table__story">
+        <div class="sunlit-table__story-copy">
+          <div class="sunlit-table__desktop-story">
+            <p>햇살이 비치는 해안의 풍경처럼, 일상에도 다채로운 색이 머물 수 있도록.<br>깊이감 있는 블루와 부드러운 버터 옐로를 중심으로 색상의 대비와 균형을 섬세하게 담아냈습니다.<br>간결한 형태 위에 더해진 컬러와 위트 있는 레터링은 테이블웨어에 개성을 더하고,<br>평범한 식사 시간을 더욱 특별한 순간으로 완성합니다.</p>
+          </div>
+          <div class="sunlit-table__story-title"><p>「DESIGN STORY」</p><h3>THE COLORS<br>OF<br>A SUNNY DAY</h3></div>
+          <p class="sunlit-table__mobile-story">햇살이 머무는 해안의 색채에서 영감을 얻어,<br>깊이 있는 블루와 부드러운 버터 옐로의 조화,<br>위트 있는 레터링으로 일상에 특별한 개성을 더합니다.</p>
+        </div>
+        <ul class="sunlit-table__products" aria-label="Sunlit Table 컬렉션 제품">
+          <li><a href="#shop" aria-label="Sunlit Table 블루 트레이 자세히 보기"><img src="bayedit_images/sunlit_table/sunlit_table_three_section_plate_blue.jpg" alt="깊은 블루 컬러의 직사각형 세라믹 트레이" loading="lazy"></a></li>
+          <li><a href="#shop" aria-label="Sunlit Table 아이보리 볼 자세히 보기"><img src="bayedit_images/sunlit_table/sunlit_table_bowl_white.jpg" alt="옐로 라인이 둘러진 아이보리 세라믹 볼" loading="lazy"></a></li>
+          <li><a href="#shop" aria-label="Sunlit Table 옐로 머그 자세히 보기"><img src="bayedit_images/sunlit_table/sunlit_table_mug_yellow.jpg" alt="따뜻한 옐로 컬러의 세라믹 머그" loading="lazy"></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Deep Blue Line 컬렉션 -->
+    <section class="deep-blue-section" aria-labelledby="deep-blue-heading">
+      <div class="deep-blue__intro">
+        <div class="deep-blue__intro-copy">
+          <p class="deep-blue__number">03 / COLLECTION</p>
+          <p class="deep-blue__tagline">깊은 바다의 색, 섬세한 선의 조화</p>
+          <h2 id="deep-blue-heading">DEEP BLUE LINE</h2>
+          <p class="deep-blue__description">
+            깊고 차분한 바다의 푸른빛과 반복되는 스트라이프 패턴에서 영감을 얻었습니다.<br class="deep-blue__desktop-break">
+            아이보리와 네이비의 절제된 대비,<br class="deep-blue__desktop-break">
+            일정한 간격으로 이어지는 섬세한 선들이 간결한 형태에 리듬감을 더합니다.<br class="deep-blue__desktop-break">
+            클래식한 아름다움에 현대적인 감각을 더해<br class="deep-blue__desktop-break">
+            시간이 지나도 오래도록 매력적인 테이블웨어를 제안합니다.
+          </p>
+        </div>
+        <img class="deep-blue__hero-image" src="bayedit_images/banner_image/tableware_full_deep_blue_line.jpg" alt="네이비 스트라이프 테이블웨어로 차린 식탁" loading="lazy">
+      </div>
+      <div class="deep-blue__story">
+        <div class="deep-blue__story-copy">
+          <div class="deep-blue__story-title">
+            <p>「DESIGN STORY」</p>
+            <h3 class="deep-blue__desktop-title">THE RHYTHM<br>OF<br>LINES</h3>
+            <h3 class="deep-blue__mobile-title">THE COLORS<br>OF<br>A SUNNY DAY</h3>
+          </div>
+          <div class="deep-blue__story-description">
+            <div class="deep-blue__desktop-story">
+              <p>하나의 선이 모여 만들어내는 균형과 반복의 아름다움에 주목했습니다.<br>깊이 있는 네이비 컬러를 바탕으로 섬세한 스트라이프를 더하고,<br>선의 간격과 방향에 따라 달라지는 시각적인 리듬을 표현했습니다.</p>
+              <p>장식은 절제하고 형태와 패턴의 조화에 집중하여 단순하지만<br>분명한 존재감을 지닌 디자인을 완성했습니다.</p>
+            </div>
+            <p class="deep-blue__mobile-story">하나의 선이 모여 만들어내는 균형과 리듬.<br>깊이 있는 네이비와 섬세한 스트라이프의 조화로<br>단순하지만 분명한 존재감을 완성합니다.</p>
+          </div>
+        </div>
+        <ul class="deep-blue__products" aria-label="Deep Blue Line 컬렉션 제품">
+          <li><a href="#shop" aria-label="Deep Blue Line 스트라이프 플레이트 자세히 보기"><img src="bayedit_images/deep_blue_line/deep_blue_dinner_plate_blue.jpg" alt="네이비 스트라이프 원형 플레이트" loading="lazy"></a></li>
+          <li><a href="#shop" aria-label="Deep Blue Line 스트라이프 볼 자세히 보기"><img src="bayedit_images/deep_blue_line/deep_blue_cereal_bowl_blue.jpg" alt="네이비 스트라이프 세라믹 볼" loading="lazy"></a></li>
+          <li><a href="#shop" aria-label="Deep Blue Line 컵과 소서 자세히 보기"><img src="bayedit_images/deep_blue_line/deep_blue_coffee_cup_blue.jpg" alt="네이비 스트라이프 컵과 소서" loading="lazy"></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 브랜드 공간 및 방문 안내 -->
+    <section class="brand-space-section is-store" aria-labelledby="visit-us-heading" id="visit-us" data-active-panel="visit">
+      <p class="brand-space__eyebrow">BRAND SPACE</p>
+      <nav class="brand-space__tabs" aria-label="브랜드 공간 메뉴">
+        <button class="brand-space__tab" type="button" data-space-panel="news" data-space-label="BAY EDIT / BRAND NEWS" data-space-tagline="" data-space-heading="WHAT’S NEW|AT BAY EDIT." data-space-description="BAY EDIT의 새로운 소식과|시즌 컬렉션, 한정 프로모션까지 가장 먼저 만나보세요." data-space-cta="MORE NEWS" aria-label="브랜드 뉴스 보기"><span class="brand-space__tab-desktop">BRAND NEWS</span><span class="brand-space__tab-mobile">NEWS</span></button>
+        <button class="brand-space__tab" type="button" data-space-panel="event" data-space-label="BAY EDIT / REVIEW EVENT" data-space-tagline="" data-space-heading="SHARE YOUR|REAL REVIEW." data-space-description="BAY EDIT 제품을|사용해보고 솔직한 리뷰를 남겨주세요.|매월 베스트 리뷰를 선정해 특별한 선물을 드립니다." data-space-cta="WRITE A REVIEW">EVENT</button>
+        <button class="brand-space__tab" type="button" data-space-panel="membership" data-space-label="BAY EDIT / MEMBERSHIP BENEFITS" data-space-tagline="" data-space-heading="MORE MEMBERSHIP,|MORE JOY." data-space-description="첫 구매를 위한 웰컴 혜택부터|무료 배송과 회원 전용 선물까지,|BAY EDIT만의 특별한 즐거움을 경험해 보세요." data-space-cta="EXPLORE MEMBERSHIP">MEMBERSHIP</button>
+        <button class="brand-space__tab brand-space__tab--active" type="button" data-space-panel="visit" data-space-label="BAY EDIT / STORE" data-space-tagline="바다와 일상이 만나는 공간" data-space-heading="VISIT BAY EDIT" data-space-description="BAY EDIT가 제안하는 라이프스타일을 공간에서 경험해 보세요.|자연의 색과 소재에서 영감을 얻은 테이블웨어부터|일상에 특별함을 더하는 다양한 오브제까지,|브랜드의 감각을 직접 느낄 수 있는 공간을 소개합니다." data-space-cta="EXPLORE OUR SPACE" aria-current="page">VISIT US</button>
+      </nav>
+      <div class="brand-space__content">
+        <div class="brand-space__image-wrap">
+          <div class="brand-space__image-track">
+            <img class="brand-space__image" src="bayedit_images/store_image/store_interior.jpg" alt="바다 전망을 바라보며 테이블웨어를 만날 수 있는 BAY EDIT 매장" loading="lazy">
+            <img class="brand-space__image" src="bayedit_images/store_image/store_interior2.jpg" alt="BAY EDIT 매장 내부의 테이블웨어 진열 공간" loading="lazy">
+            <img class="brand-space__image" src="bayedit_images/store_image/store_interior3.jpg" alt="BAY EDIT 매장 내부의 테이블웨어와 생활 소품" loading="lazy">
+            <img class="brand-space__image" src="bayedit_images/store_image/store_interior4.jpg" alt="BAY EDIT 매장의 테이블웨어 공간" loading="lazy">
+            <img class="brand-space__image" src="bayedit_images/store_image/store_interior6.jpg" alt="BAY EDIT 매장 안쪽 공간" loading="lazy">
+            <img class="brand-space__image" src="bayedit_images/store_image/store_interior7.jpg" alt="BAY EDIT 매장의 바다 전망 공간" loading="lazy">
+            <img class="brand-space__image" src="bayedit_images/store_image/store_interior8.jpg" alt="BAY EDIT 매장의 제품 진열 공간" loading="lazy">
+            <img class="brand-space__image" src="bayedit_images/store_image/store_interior9.jpg" alt="BAY EDIT 매장의 테이블웨어 쇼룸" loading="lazy">
+            <img class="brand-space__image" src="bayedit_images/banner_image/tableware_full_coastal_stripe.jpg" alt="햇살 아래 테이블웨어와 식탁을 소개하는 BAY EDIT 브랜드 뉴스" loading="eager">
+            <img class="brand-space__image" src="bayedit_images/banner_image/tableware_full_deep_blue_line.jpg" alt="네이비 테이블웨어 리뷰 이벤트" loading="eager">
+            <img class="brand-space__image" src="bayedit_images/packaging/full_package.jpg" alt="BAY EDIT 멤버십 선물 패키지" loading="eager">
+          </div>
+          <button class="brand-space__image-arrow brand-space__image-arrow--prev" type="button" data-brand-tab="prev" aria-label="이전 브랜드 탭 보기"><span aria-hidden="true">←</span></button>
+          <button class="brand-space__image-arrow brand-space__image-arrow--next" type="button" data-brand-tab="next" aria-label="다음 브랜드 탭 보기"><span aria-hidden="true">→</span></button>
+          <a class="brand-space__explore" href="#visit-us">EXPLORE OUR SPACE <span aria-hidden="true">⟶</span></a>
+        </div>
+        <div class="brand-space__copy">
+          <div class="brand-space__intro-copy">
+            <p class="brand-space__store-label">BAY EDIT / STORE</p>
+            <p class="brand-space__tagline">바다와 일상이 만나는 공간</p>
+            <h2 id="visit-us-heading">VISIT BAY EDIT</h2>
+            <p class="brand-space__description">
+              BAY EDIT가 제안하는 라이프스타일을 공간에서 경험해 보세요.<br>
+              자연의 색과 소재에서 영감을 얻은 테이블웨어부터<br>
+              일상에 특별함을 더하는 다양한 오브제까지,<br>
+              브랜드의 감각을 직접 느낄 수 있는 공간을 소개합니다.
+            </p>
+            <div class="brand-space__rule" aria-hidden="true"></div>
+          </div>
+          <dl class="brand-space__details">
+            <div><dt>LOCATION</dt><dd>부산 영도구 영선동4가 605-3</dd></div>
+            <div><dt>OPENING HOURS</dt><dd>10:00 - 19:00</dd></div>
+          </dl>
+          <a class="brand-space__explore brand-space__explore--desktop" href="#visit-us">EXPLORE OUR SPACE <span aria-hidden="true">⟶</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 리뷰 및 인스타그램 -->
+    <section class="review-section" aria-labelledby="review-heading" id="review">
+      <p class="review-section__eyebrow">REVIEW</p>
+      <div class="review-section__bar">
+        <h2 id="review-heading">BLOG AND INSTAGRAM</h2>
+        <a href="#review-gallery">VIEW MORE <span aria-hidden="true">⟶</span></a>
+      </div>
+      <div class="review-section__grid" id="review-gallery">
+        <a class="review-tile review-tile--creator" href="#review-gallery" aria-label="BAY EDIT 테이블웨어를 즐기는 모습">
+          <img src="bayedit_images/main_image/08_pc_review_img_1.jpg" alt="네이비 스트라이프 컵과 접시를 든 고객" loading="lazy">
+        </a>
+        <div class="review-tile review-tile--story">
+          <p>A<br>TABLE<br>STORY</p>
+          <span>WITH BAY EDIT</span>
+        </div>
+        <a class="review-tile review-tile--reader" href="#review-gallery" aria-label="BAY EDIT와 함께하는 여유로운 시간">
+          <img src="bayedit_images/main_image/08_pc_review_img_3.jpg" alt="책을 읽으며 디저트와 차를 즐기는 모습" loading="lazy">
+        </a>
+        <div class="review-tile review-tile--share">
+          <div><h3>SHARE YOUR MOMENT</h3><p>당신의 일상을 공유해주세요.</p></div>
+        </div>
+        <div class="review-tile review-tile--slow"><p>SLOW<br>LIVING</p></div>
+        <a class="review-tile review-tile--food" href="#review-gallery" aria-label="테이블웨어와 함께 나누는 식사">
+          <img src="bayedit_images/main_image/08_pc_review_img_5.jpg" alt="그릇에 담긴 빵을 함께 나누는 모습" loading="lazy">
+        </a>
+        <div class="review-tile review-tile--quote">
+          <div><h3>CUSTOMER REVIEW</h3><blockquote>“매일의 식탁이 조금 더 특별해졌어요.”</blockquote><p>@sunny_home</p></div>
+        </div>
+        <a class="review-tile review-tile--table" href="#review-gallery" aria-label="BAY EDIT 테이블웨어로 차린 식탁">
+          <img src="bayedit_images/main_image/08_pc_review_img_7.jpg" alt="블루와 아이보리 테이블웨어로 차린 식탁" loading="lazy">
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="site-footer" id="site-footer">
+    <nav class="site-footer__nav" aria-label="푸터 메뉴">
+      <div class="site-footer__column">
+        <h2>POLICY</h2>
+        <ul>
+          <li><a href="#terms">이용약관</a></li>
+          <li><a href="#privacy">개인정보처리방침</a></li>
+          <li><a href="#legal-notice">법적고지</a></li>
+          <li><a href="#video-policy">영상정보처리기기 운영/관리 방침</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__column">
+        <h2>CS</h2>
+        <ul>
+          <li><a href="#notice">공지사항</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">1:1문의</a></li>
+          <li><a href="#wholesale">대량구매</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__column">
+        <h2>SOCIALS</h2>
+        <ul>
+          <li><a href="https://www.instagram.com/">INSTAGRAM</a></li>
+          <li><a href="https://www.youtube.com/">YOUTUBE</a></li>
+          <li><a href="#visit-us">STORES</a></li>
+        </ul>
+      </div>
+    </nav>
+    <div class="site-footer__legal">
+      <p>본 사이트의 컨텐츠는 저작권법의 보호를 받는 바, 상업적 목적의 무단전재, 복사, 배포 등을 금합니다.</p>
+      <p>사업자 등록번호 : 123-45-67890 통신판매번호 : 2026-베이이디트-1230 BAYEDIT 고객센터 1500-1234</p>
+      <p class="site-footer__copyright">COPYRIGHT © BAYEDITBUSAN ALL RIGHTS RESERVED.</p>
+    </div>
+    <a class="site-footer__wordmark" href="index.html" aria-label="BAY EDIT 홈">BAY EDIT</a>
+  </footer>
+</body>
+</html>
+
+
+
+
+
+
+

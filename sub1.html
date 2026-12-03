@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BAY EDIT 테이블웨어 컬렉션을 만나보세요.">
+  <title>Shop | BAY EDIT</title>
+  <link rel="icon" type="image/svg+xml" href="bayedit_images/bayedit_favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Italiana&family=Manrope:wght@200..800&family=Ysabeau:wght@400;600&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/sub1.css">
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="js/common.js" defer></script>
+  <script src="js/sub1.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">본문 바로가기</a>
+
+  <!-- 헤더 및 전체 메뉴 -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <button class="site-header__menu-button" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="site-primary-nav"></button>
+      <nav class="site-header__nav site-header__nav--primary" id="site-primary-nav" aria-label="주요 메뉴">
+        <div class="site-header__item">
+          <a class="site-header__link" href="sub1.html">Shop</a>
+          <div class="site-header__submenu" aria-label="Shop 하위 메뉴">
+            <ul class="site-header__submenu-list">
+              <li><a href="sub1.html#bowls">Bowls</a></li>
+              <li><a href="sub1.html#plates">Plates</a></li>
+              <li><a href="sub1.html#mugs">Mugs</a></li>
+              <li><a href="sub1.html#cutlery">Cutlery</a></li>
+              <li><a href="sub1.html#all">All</a></li>
+            </ul>
+            <ul class="site-header__submenu-utility">
+              <li><a href="#order">주문조회</a></li>
+              <li><a href="#mypage">마이페이지</a></li>
+              <li><a href="#login">로그인/회원가입</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="site-header__item">
+          <a class="site-header__link" href="sub2.html">Promotion</a>
+          <div class="site-header__submenu" aria-label="Promotion 하위 메뉴">
+            <ul class="site-header__submenu-list">
+              <li><a href="sub2.html#event">Event</a></li>
+              <li><a href="sub2.html#membership">Membership</a></li>
+              <li><a href="sub2.html#review">Review</a></li>
+            </ul>
+            <ul class="site-header__submenu-utility">
+              <li><a href="#order">주문조회</a></li>
+              <li><a href="#mypage">마이페이지</a></li>
+              <li><a href="#login">로그인/회원가입</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="site-header__item">
+          <a class="site-header__link" href="sub3.html">About</a>
+          <div class="site-header__submenu" aria-label="About 하위 메뉴">
+            <ul class="site-header__submenu-list">
+              <li><a href="sub3.html#our-story">Our story</a></li>
+              <li><a href="sub3.html#visit">Visit</a></li>
+            </ul>
+            <ul class="site-header__submenu-utility">
+              <li><a href="#order">주문조회</a></li>
+              <li><a href="#mypage">마이페이지</a></li>
+              <li><a href="#login">로그인/회원가입</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <a class="site-header__logo" href="index.html" aria-label="BAY EDIT 홈"><img class="site-header__logo-image" src="images/bay-edit-logo.svg" alt=""></a>
+      <nav class="site-header__nav site-header__nav--utility" aria-label="계정 및 쇼핑 메뉴">
+        <a class="site-header__link" href="#account">Account</a>
+        <a class="site-header__link" href="#search">Search</a>
+        <a class="site-header__link" href="#cart">Cart</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 메인 콘텐츠 -->
+  <main id="main-content" class="shop-page">
+    <!-- Shop 배너 -->
+    <section class="shop-hero" aria-label="Shop">
+      <div class="shop-hero__title-panel"><h1 class="shop-hero__title">Shop</h1></div>
+    </section>
+
+    <!-- Shop 소개 -->
+    <section class="shop-intro" aria-labelledby="shop-heading">
+      <h2 class="shop-intro__heading" id="shop-heading">매일의 식탁에, 작은 취향을 더하다.</h2>
+      <p class="shop-intro__description">일상의 순간을 더욱 아름답게 채우는 BAY EDIT의 테이블웨어 컬렉션.</p>
+    </section>
+
+    <!-- 컬렉션 카테고리 및 정렬 -->
+    <section class="shop-catalog" id="tableware" aria-label="상품 카테고리">
+      <div class="shop-catalog__toolbar">
+        <ul class="shop-categories" aria-label="상품 카테고리 필터">
+          <li><button class="shop-categories__button is-active" type="button" data-category-filter="all" aria-pressed="true">All pieces</button></li>
+          <li><button class="shop-categories__button" type="button" data-category-filter="bowls" aria-pressed="false">Bowls</button></li>
+          <li><button class="shop-categories__button" type="button" data-category-filter="plates" aria-pressed="false">Plates</button></li>
+          <li><button class="shop-categories__button" type="button" data-category-filter="cups" aria-pressed="false">Cups</button></li>
+          <li><button class="shop-categories__button" type="button" data-category-filter="cutlery" aria-pressed="false">Cutlery</button></li>
+        </ul>
+        <label class="shop-catalog__sort-label" for="shop-sort">Sort by</label>
+        <select class="shop-catalog__sort" id="shop-sort" aria-label="상품 정렬" data-shop-sort>
+          <option value="featured">추천순</option>
+          <option value="price-asc">낮은 가격순</option>
+          <option value="price-desc">높은 가격순</option>
+          <option value="name">상품명순</option>
+        </select>
+      </div>
+      <p class="shop-catalog__caption" id="all-pieces">BAY EDIT SHOP ALL · COPY CONCEPT</p>
+      <ul class="shop-products" data-shop-products aria-label="BAY EDIT 전체 상품"></ul>
+    </section>
+    <!-- 컬렉션 소개 배너 -->
+    <section class="shop-feature" aria-labelledby="shop-feature-heading">
+      <img class="shop-feature__image" src="bayedit_images/banner_image/tableware_full_deep_blue_line.jpg" alt="네이비 스트라이프 테이블웨어로 차린 식탁" loading="lazy">
+      <div class="shop-feature__copy">
+        <h2 id="shop-feature-heading">다양한 취향이 모이는 곳.</h2>
+        <p>형태와 색, 패턴으로 다채롭게 풀어낸<br>BAY EDIT의 컬렉션을 만나보세요.</p>
+        <a class="shop-feature__link" href="index.html#soft-shore-heading">전체 컬렉션 보러가기 <span aria-hidden="true">⟶</span></a>
+      </div>
+    </section>
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="site-footer" id="site-footer">
+    <nav class="site-footer__nav" aria-label="푸터 메뉴">
+      <div class="site-footer__column">
+        <h2>POLICY</h2>
+        <ul>
+          <li><a href="#terms">이용약관</a></li>
+          <li><a href="#privacy">개인정보처리방침</a></li>
+          <li><a href="#legal-notice">법적고지</a></li>
+          <li><a href="#video-policy">영상정보처리기기 운영/관리 방침</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__column">
+        <h2>CS</h2>
+        <ul>
+          <li><a href="#notice">공지사항</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">1:1문의</a></li>
+          <li><a href="#wholesale">대량구매</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__column">
+        <h2>SOCIALS</h2>
+        <ul>
+          <li><a href="https://www.instagram.com/">INSTAGRAM</a></li>
+          <li><a href="https://www.youtube.com/">YOUTUBE</a></li>
+          <li><a href="#visit-us">STORES</a></li>
+        </ul>
+      </div>
+    </nav>
+    <div class="site-footer__legal">
+      <p>본 사이트의 컨텐츠는 저작권법의 보호를 받는 바, 상업적 목적의 무단전재, 복사, 배포 등을 금합니다.</p>
+      <p>사업자 등록번호 : 123-45-67890 통신판매번호 : 2026-베이이디트-1230 BAYEDIT 고객센터 1500-1234</p>
+      <p class="site-footer__copyright">COPYRIGHT © BAYEDITBUSAN ALL RIGHTS RESERVED.</p>
+    </div>
+    <a class="site-footer__wordmark" href="index.html" aria-label="BAY EDIT 홈">BAY EDIT</a>
+  </footer>
+</body>
+</html>
+
+
+
+
+
+
+
