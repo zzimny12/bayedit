@@ -89,7 +89,7 @@
 @media (max-width: 600px) {
   .story-hero { height: 72vh; min-height: 520px; max-height: 700px; }
   .story-hero > img { object-position: 37% center; }
-  .story-hero h1 { bottom: 12px; font-size: clamp(52px, 16vw, 68px); }
+  .story-hero h1 { bottom: 12px; font-size: clamp(38px, 12vw, 52px); }
   .story-origin { padding: 54px 7% 64px; }
   .story-origin__row, .story-origin__row--philosophy { display: flex; flex-direction: column; align-items: stretch; gap: 24px; min-height: auto; }
   .story-origin__row + .story-origin__row { margin-top: 64px; }
@@ -120,8 +120,9 @@
   .story-store__banner { padding-right: 7%; padding-left: 7%; }
   .story-store__banner ul { width: 100%; }
   .story-store__showroom { padding: 48px 7% 54px; }
-  .story-store__heading-row { gap: 12px; }
+  .story-store__heading-row { align-items: flex-start; flex-direction: column; gap: 4px; }
   .story-store__floor-content h3 { font-size: 23px; }
+  .story-store__floor { margin: 0 0 8px; text-align: left; }
   .story-store__floor-tab > span:first-child { align-items: flex-start; flex-direction: column; gap: 2px; }
   .story-store__gallery { grid-template-columns: 1fr; gap: 12px; }
   .story-store__gallery img { height: 220px; }

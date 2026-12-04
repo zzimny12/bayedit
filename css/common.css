@@ -320,6 +320,29 @@ body {
 }
 
 @media (max-width: 600px) {
+  /* 모바일 메뉴 링크 터치 영역 */
+  .site-header__submenu-list {
+    gap: 6px;
+  }
+
+  .site-header__submenu-list a {
+    display: block;
+    padding: 12px 0;
+    font-size: 18px;
+    line-height: 1.5;
+  }
+
+  .site-header__submenu-utility {
+    gap: 4px;
+  }
+
+  .site-header__submenu-utility a {
+    display: block;
+    padding: 14px 0;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
   .site-header {
     height: 50px;
   }

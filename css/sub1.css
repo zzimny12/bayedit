@@ -177,6 +177,7 @@
 
   .shop-hero__title {
     font-size: clamp(52px, 14vw, 80px);
+    transform: rotate(-90deg);
   }
 
   .shop-intro {
