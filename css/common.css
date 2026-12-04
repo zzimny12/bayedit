@@ -51,6 +51,7 @@ body {
   --color-support-text: #ffffff;
   --color-background: #f8f6f0;
   --color-muted-gray: #c5c4c0;
+  --color-cta-ivory: rgba(245, 241, 231, 0.85);
 }
 .site-header {
   position: fixed;

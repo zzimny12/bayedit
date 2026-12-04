@@ -700,6 +700,23 @@
   .category-section__image { transition: none; }
 }
 
+/* 모바일 메인 배너 CTA 버튼 */
+@media (max-width: 400px) {
+  .main-banner .main-banner__link {
+    border: 0;
+    border-radius: 0;
+    background: var(--color-cta-ivory);
+    box-shadow: none;
+    color: var(--color-body-text);
+    text-shadow: none;
+  }
+}
+
+/* 모바일 브랜드 공간 이미지 화살표 숨김 */
+@media (max-width: 400px) {
+  .brand-space__image-arrow { display: none; }
+}
+
 
 
 
