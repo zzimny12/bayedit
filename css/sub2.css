@@ -433,12 +433,18 @@
 .review-event__intro {
   display: grid;
   grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto 1fr;
+  grid-template-areas:
+    "products eyebrow"
+    "products heading"
+    "products description";
   align-items: center;
   min-height: 380px;
   margin: 0 8%;
 }
 
 .review-event__products {
+  grid-area: products;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -453,11 +459,8 @@
   object-fit: contain;
 }
 
-.review-event__copy {
-  padding: 0 2% 0 5%;
-}
-
 .review-event__eyebrow {
+  grid-area: eyebrow;
   display: flex;
   align-items: center;
   gap: 44px;
@@ -476,6 +479,7 @@
 }
 
 .review-event__heading {
+  grid-area: heading;
   margin: 0 0 44px;
   color: var(--color-heading);
   font-family: var(--font-italiana);
@@ -485,6 +489,7 @@
 }
 
 .review-event__description {
+  grid-area: description;
   margin: 0;
   font-size: 20px;
   line-height: 1.8;
@@ -969,16 +974,8 @@
     margin: 0 6%;
   }
 
-  .review-event__products {
-    order: 2;
-  }
-
   .review-event__products img {
     width: 82%;
-  }
-
-  .review-event__copy {
-    padding: 0;
   }
 
   .review-event__eyebrow {
@@ -1202,4 +1199,47 @@
     min-height: 48px;
     font-size: 14px;
   }
+}
+
+/* 모바일 리뷰 소개를 제목, 이미지, 본문 순서로 세로 배치합니다. */
+@media (max-width: 600px) {
+  .review-event { padding-top: 46px; }
+
+  .review-event__intro {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto auto auto;
+    grid-template-areas: "eyebrow" "heading" "products" "description";
+    gap: 14px;
+    min-height: 0;
+    margin: 0 6%;
+  }
+
+  .review-event__eyebrow {
+    gap: 18px;
+    margin: 0;
+    font-size: 12px;
+  }
+
+  .review-event__heading {
+    max-width: 100%;
+    margin: 0;
+    font-size: clamp(34px, 8.7vw, 40px);
+    line-height: 1.15;
+  }
+
+  .review-event__products { min-height: 0; }
+
+  .review-event__products img {
+    width: min(82%, 360px);
+    aspect-ratio: 1.5;
+  }
+
+  .review-event__description {
+    margin: 0;
+    font-size: clamp(15px, 4vw, 17px);
+    line-height: 1.8;
+    text-align: left;
+  }
+
+  .review-event__description br { display: none; }
 }
