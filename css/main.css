@@ -433,7 +433,7 @@
   .sunlit-table__desktop-break { display: none; }
   .sunlit-table__hero-image { order: 2; width: calc(100% - 30px); height: 361px; margin-left: 30px; border-bottom-left-radius: 22% 22%; }
   .sunlit-table__story { height: 578px; margin: -60px 0 0; }
-  .sunlit-table__story::before { height: 484px; background-position: center; }
+  .sunlit-table__story::before { height: calc(323px + 15.2vw); background-position: center; }
   .sunlit-table__story-copy { display: block; width: auto; margin: 0 20px; padding: 88px 0 0; }
   .sunlit-table__desktop-story { display: none; }
   .sunlit-table__story-title > p { font-size: 17px; }
@@ -454,7 +454,7 @@
   .deep-blue__desktop-break { display: none; }
   .deep-blue__hero-image { order: 2; width: 92.5%; height: 359px; border-bottom-left-radius: 0; border-bottom-right-radius: 22% 22%; }
   .deep-blue__story { height: 594px; margin: -60px 0 0; }
-  .deep-blue__story::before { height: 537px; background-position: center; }
+  .deep-blue__story::before { height: calc(323px + 15.2vw); background-position: center; }
   .deep-blue__story-copy { display: block; width: auto; margin: 0 20px; padding-top: 88px; }
   .deep-blue__story-title { text-align: right; }
   .deep-blue__story-title > p { font-size: 17px; }
