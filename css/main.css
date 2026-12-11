@@ -16,8 +16,8 @@
 .main-banner__viewport, .main-banner__track, .main-banner__slide, .main-banner__image { border: none !important; outline: none !important; box-shadow: none !important; }
 .main-banner__slide { position: relative; flex: 0 0 auto; aspect-ratio: 1920 / 850; overflow: hidden; color: var(--color-support-text); }
 .main-banner__slide::after { position: absolute; inset: 0; z-index: 1; content: ""; pointer-events: none; }
-.main-banner__slide--benefit::after { background: linear-gradient(90deg, transparent 43%, rgb(20 28 31 / 4%) 58%, rgb(20 28 31 / 38%) 100%); }
-.main-banner__slide--guarantee::after { background: linear-gradient(90deg, rgb(20 28 31 / 38%) 0%, rgb(20 28 31 / 12%) 34%, transparent 65%); }
+.main-banner__slide--benefit::after { background: radial-gradient(ellipse 38% 62% at 76% 64%, rgb(102 143 166 / 62%) 0%, rgb(75 111 134 / 42%) 48%, transparent 100%), linear-gradient(90deg, transparent 43%, rgb(44 70 86 / 12%) 58%, rgb(44 70 86 / 48%) 100%); }
+.main-banner__slide--guarantee::after { background: linear-gradient(90deg, rgb(160 142 91 / 42%) 0%, rgb(216 197 138 / 24%) 38%, transparent 68%); }
 .main-banner__image { position: absolute; inset: -1px; width: calc(100% + 2px); height: calc(100% + 2px); object-fit: cover; }
 .main-banner__copy { position: absolute; z-index: 2; top: 50%; right: 10%; width: min(36%, 660px); transform: translateY(-50%); text-align: center; text-shadow: 0 1px 12px rgb(0 0 0 / 25%); }
 .main-banner__slide--benefit .main-banner__copy { top: 62%; }
